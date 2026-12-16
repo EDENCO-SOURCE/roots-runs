@@ -24,6 +24,7 @@ import personalAsset from "@/assets/personal.webp.asset.json";
 import storyPostAsset from "@/assets/storyPost.webp.asset.json";
 import privacyPostAsset from "@/assets/privacyPost.webp.asset.json";
 import lossPostAsset from "@/assets/lossPost.webp.asset.json";
+import homelandAsset from "@/assets/homeland.webp.asset.json";
 
 export const photos = {
   contactHero: { src: contactHeroAsset.url, alt: "A volunteer holding a baby at the Lagos Food Bank" },
@@ -51,6 +52,7 @@ export const photos = {
   personal: { src: personalAsset.url, alt: "A smiling team volunteering together outdoors" },
   storyPost: { src: storyPostAsset.url, alt: "A smiling family sharing a joyful moment in traditional attire" },
   privacyPost: { src: privacyPostAsset.url, alt: "Family hands held together in a black and white photograph" },
+  homeland: { src: homelandAsset.url, alt: "Rolling green tea fields and trees in Kericho, Kenya" },
   lossPost: { src: lossPostAsset.url, alt: "A family standing together outdoors in colourful attire" },
 };
 
@@ -59,9 +61,19 @@ export const images = { familyVideo };
 export const HOME_HERO = {
   eyebrow: "Diaspora concierge · Kenya",
   title: "Your trusted hands back home.",
-  lede: "Warm, dependable support for the people and responsibilities you love in Kenya. Created exclusively for Kenyans living, working or studying abroad.",
+  lede: "Someone kind to sit with your mother, visit your child at school or look in on the house, when you cannot be there yourself. Made for Kenyans living, working or studying abroad.",
   primaryLabel: "Request support",
   secondaryLabel: "Explore our services",
+};
+
+export const FOOTER = {
+  eyebrow: "Back home",
+  title: "Far away does not have to mean absent.",
+  text: "Whatever is waiting for you back home, we can be there on your behalf, and tell you how it went.",
+  tagline: "Your trusted hands back home",
+  note: "We serve every county in Kenya and reply within 24 hours, by email or WhatsApp.",
+  photoCredit: "Photograph: tea fields in Kericho, Kenya, by Ahero dala (CC BY-SA 4.0)",
+  photoCreditUrl: "https://commons.wikimedia.org/wiki/File:Tea_farming_in_Kericho_03.JPG",
 };
 
 export const EMAIL = "hello@rootsandruns.africa";
@@ -86,7 +98,7 @@ export const SERVICES: Service[] = [
     slug: "hospital-and-home-visits",
     title: "Hospital & Home Visits",
     summary:
-      "Gentle companionship and thoughtful essentials such as food, clothing, flowers or a card, arranged with the necessary permission and in line with facility rules. Non-medical support only.",
+      "When someone you love is unwell and you are an ocean away, we sit with them and bring food, clothing, flowers or a card from you. Arranged with the necessary permission and in line with facility rules. Non-medical support only.",
     image: photos.hospital.src,
     imageAlt: photos.hospital.alt,
   },
@@ -94,7 +106,7 @@ export const SERVICES: Service[] = [
     slug: "family-check-ins",
     title: "Family Check-Ins",
     summary:
-      "One-off or scheduled visits for parents, grandparents and relatives, with friendly company, grocery deliveries and a warm update on how the visit went.",
+      "A one-off or regular visit to your parents, grandparents and relatives. We bring the groceries, stay for a proper chat, and tell you honestly how they are doing.",
     image: photos.family.src,
     imageAlt: photos.family.alt,
   },
@@ -142,7 +154,7 @@ export const SERVICES: Service[] = [
     slug: "gifts-and-deliveries",
     title: "Gifts & Deliveries",
     summary:
-      "Flowers, cakes, personalised hampers and handwritten notes, sourced around your budget, location and timing. For birthdays, anniversaries, thanksgiving, or simply when you miss them.",
+      "Flowers, a cake, a hamper or a note in your own words, chosen around your budget and delivered on the day that matters. For birthdays, anniversaries, thanksgiving, or simply because you miss them.",
     image: photos.gifts.src,
     imageAlt: photos.gifts.alt,
   },
@@ -150,7 +162,7 @@ export const SERVICES: Service[] = [
     slug: "errands-and-home-support",
     title: "Errands & Home Support",
     summary:
-      "Groceries, pharmacy collections where permitted, document deliveries, home checks, and supervising technicians, from a solar installation to new curtains or a full home makeover.",
+      "The everyday things that are hard to sort out from abroad: groceries, pharmacy collections where permitted, document deliveries, home checks, and supervising technicians, from a solar installation to new curtains or a full home makeover.",
     image: photos.errands.src,
     imageAlt: photos.errands.alt,
   },
@@ -158,7 +170,7 @@ export const SERVICES: Service[] = [
     slug: "property-checks",
     title: "Property Checks",
     summary:
-      "Regular or one-off checks on your home, rental, land or project, with a clear photo and video report so you always know how things stand.",
+      "You worked hard for it. We look in on your home, rental, land or project, regularly or just once, and send photos and video so you can see for yourself how things stand.",
     image: photos.property.src,
     imageAlt: photos.property.alt,
     heading: "Peace of mind for what you have built back home.",
@@ -187,7 +199,7 @@ export const SERVICES: Service[] = [
     slug: "bereavement-and-after-burial-visits",
     title: "Bereavement & After-Burial Visits",
     summary:
-      "For funerals you could not attend: a gentle visit to the family, a visit to the graveside, and a heartfelt update from someone who was there for you.",
+      "When you could not travel for the funeral, we visit the family and the graveside for you, and afterwards tell you about it as someone who was there.",
     image: photos.bereavement.src,
     imageAlt: photos.bereavement.alt,
     heading: "When you could not be there to say goodbye.",
@@ -215,7 +227,7 @@ export const SERVICES: Service[] = [
     slug: "special-occasions",
     title: "Special Occasions",
     summary:
-      "Tell us what would bring joy to your loved one and we will help make it happen, with care and attention to every detail.",
+      "Birthdays, graduations and weddings still come round while you are away. Tell us what would make your loved one smile, and we will take care of the details.",
     image: photos.occasions.src,
     imageAlt: photos.occasions.alt,
     heading: "Celebrate the moments that matter, even from afar.",
@@ -270,24 +282,24 @@ export const REASONS = [
 export const STEPS = [
   {
     title: "Tell us what you need.",
-    text: "Share who you would like us to look in on, or what you want taken care of, along with the location, timing and any preferences. One-off or ongoing, we are happy to help.",
+    text: "Tell us who is on your mind, or what needs doing, and where and when. A single visit or a standing arrangement, both are welcome.",
   },
   {
     title: "We agree the plan.",
-    text: "We take time to understand your request, confirm that we can arrange it safely, legally and professionally, and agree the details, budget and schedule with you. For school visits, we also confirm the school’s visiting rules.",
+    text: "We listen first. Then we confirm that we can arrange it safely, legally and professionally, and agree the details, budget and schedule with you. For school visits, we also confirm the school’s visiting rules.",
   },
   {
     title: "We take care of it.",
-    text: "Our team visits, delivers, shops, supervises or sits with your loved one, with kindness and respect for your family’s privacy.",
+    text: "Someone from our team visits, delivers, shops, supervises or simply sits with your loved one, with kindness and respect for your family’s privacy.",
   },
   {
     title: "You hear back.",
-    text: "You receive a clear, friendly update on how it went, with photos or notes where appropriate, so you feel present even from afar.",
+    text: "We tell you how it went, plainly and warmly, with photos or notes where appropriate. It is the next best thing to being in the room.",
   },
 ];
 
 export const VALUES = [
-  { title: "Warmth", text: "We treat every family the way we would want ours treated." },
+  { title: "Warmth", text: "We look after your family the way we would want ours looked after." },
   {
     title: "Trust and privacy",
     text: "We ask before we act, keep details confidential and vet every team member.",
@@ -302,11 +314,11 @@ export const VALUES = [
   },
   {
     title: "Communication",
-    text: "Before, during and after every visit, you get a clear update, so you are never left wondering.",
+    text: "You hear from us before, during and after every visit, so you are never left wondering.",
   },
   {
     title: "Personal attention",
-    text: "We stay small on purpose, so every request matters.",
+    text: "We stay small on purpose, so we know your family by name.",
   },
 ];
 

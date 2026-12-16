@@ -32,3 +32,7 @@ Photographs added in December 2026 are downloaded from Pexels, not AI-generated.
 - `contactHero.webp`: https://www.pexels.com/photo/a-person-in-black-shirt-carrying-a-baby-in-pink-and-white-shirt-8061687/
 - `termsHero.webp`: https://www.pexels.com/photo/old-woman-in-traditional-dress-with-bags-of-food-12795595/
 - `videoPoster.webp`: https://www.pexels.com/photo/happy-african-family-group-portrait-in-studio-39228389/
+
+## Footer photograph (Wikimedia Commons)
+
+- `homeland.webp`: https://commons.wikimedia.org/wiki/File:Tea_farming_in_Kericho_03.JPG (photograph by Ahero dala, CC BY-SA 4.0, cropped; credited in the footer)

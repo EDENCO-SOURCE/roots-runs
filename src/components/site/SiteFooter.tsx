@@ -1,20 +1,44 @@
 import { Link } from "@tanstack/react-router";
-import { DISCLAIMER, EMAIL } from "@/content/site";
+import { DISCLAIMER, EMAIL, FOOTER, photos } from "@/content/site";
 import { PRIVACY_POST } from "@/content/blog";
 import { Wordmark } from "./Wordmark";
+import { Reveal } from "./Reveal";
 
 export function SiteFooter() {
   return (
     <footer className="bg-forest-deep text-cream">
+      <div className="relative h-[22rem] overflow-hidden md:h-[30rem]">
+        <img
+          src={photos.homeland.src}
+          alt={photos.homeland.alt}
+          width={1920}
+          height={960}
+          loading="lazy"
+          decoding="async"
+          className="footer-photo absolute inset-0 h-full w-full object-cover"
+        />
+        <div className="absolute inset-0 bg-forest-deep/55" aria-hidden="true" />
+        <div className="relative mx-auto flex h-full max-w-[90rem] items-end px-5 pb-12 md:px-12 md:pb-16">
+          <Reveal className="max-w-2xl">
+            <p className="eyebrow text-gold">{FOOTER.eyebrow}</p>
+            <p className="mt-4 font-display text-4xl leading-tight text-cream md:text-6xl">
+              {FOOTER.title}
+            </p>
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-cream/90 md:text-lg">
+              {FOOTER.text}
+            </p>
+          </Reveal>
+        </div>
+      </div>
       <div className="mx-auto max-w-[90rem] px-5 py-16 md:px-12 md:py-20">
         <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
           <div>
             <Wordmark />
             <p className="mt-6 font-display text-2xl italic text-gold">
-              Your trusted hands back home
+              {FOOTER.tagline}
             </p>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-cream/70">
-              Serving all counties in Kenya. We reply within 24 hours, by email and WhatsApp.
+              {FOOTER.note}
             </p>
           </div>
           <div>
@@ -52,6 +76,11 @@ export function SiteFooter() {
           {DISCLAIMER}
         </p>
         <p className="mt-4 text-xs text-cream/50">
+          <a href={FOOTER.photoCreditUrl} target="_blank" rel="noreferrer" className="underline-offset-4 hover:underline">
+            {FOOTER.photoCredit}
+          </a>
+        </p>
+        <p className="mt-2 text-xs text-cream/50">
           © 2026 Roots &amp; Runs Diaspora Concierge. All rights reserved.
         </p>
       </div>

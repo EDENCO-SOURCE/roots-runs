@@ -263,3 +263,21 @@
     animation: none;
   }
 }
+
+/* Footer photograph: slow, gentle drift */
+.footer-photo {
+  animation: footer-drift 28s ease-in-out infinite alternate;
+}
+@keyframes footer-drift {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.08);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .footer-photo {
+    animation: none;
+  }
+}
