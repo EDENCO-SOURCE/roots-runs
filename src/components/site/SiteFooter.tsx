@@ -6,18 +6,18 @@ import { Reveal } from "./Reveal";
 
 export function SiteFooter() {
   return (
-    <footer className="bg-forest-deep text-cream">
-      <div className="relative isolate h-[22rem] overflow-hidden md:h-[30rem]">
+    <footer className="relative isolate overflow-hidden bg-forest-deep text-cream">
         <img
           src={photos.homeland.src}
-          alt={photos.homeland.alt}
+          alt=""
           width={1920}
           height={960}
           loading="lazy"
           decoding="async"
           className="footer-photo absolute inset-0 z-0 h-full w-full object-cover"
         />
-        <div className="absolute inset-0 z-10 bg-forest-deep/55" aria-hidden="true" />
+        <div className="absolute inset-0 z-10 bg-forest-deep/70" aria-hidden="true" />
+      <div className="relative z-20 h-[22rem] md:h-[30rem]">
         <div className="relative z-20 mx-auto flex h-full max-w-[90rem] items-end px-5 pb-12 md:px-12 md:pb-16">
           <Reveal className="max-w-2xl">
             <p className="eyebrow text-gold">{FOOTER.eyebrow}</p>
@@ -30,7 +30,7 @@ export function SiteFooter() {
           </Reveal>
         </div>
       </div>
-      <div className="mx-auto max-w-[90rem] px-5 py-16 md:px-12 md:py-20">
+      <div className="relative z-20 mx-auto max-w-[90rem] px-5 py-16 md:px-12 md:py-20">
         <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
           <div>
             <Wordmark />
