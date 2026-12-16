@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, Pause, Play } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import { HOME_HERO, images, photos } from "@/content/site";
+import { HOME_HERO, images } from "@/content/site";
 
 export function SiteHero() {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -40,8 +40,7 @@ export function SiteHero() {
             loop
             playsInline
             preload="metadata"
-            poster={photos.videoPoster.src}
-            aria-label="Three generations of a family standing together"
+            aria-label="Family members spending time together"
             onPlay={() => setPlaying(true)}
             onPause={() => setPlaying(false)}
           >

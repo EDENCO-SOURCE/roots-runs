@@ -7,7 +7,7 @@ import { Reveal } from "./Reveal";
 export function SiteFooter() {
   return (
     <footer className="bg-forest-deep text-cream">
-      <div className="relative h-[22rem] overflow-hidden md:h-[30rem]">
+      <div className="relative isolate h-[22rem] overflow-hidden md:h-[30rem]">
         <img
           src={photos.homeland.src}
           alt={photos.homeland.alt}
@@ -15,10 +15,10 @@ export function SiteFooter() {
           height={960}
           loading="lazy"
           decoding="async"
-          className="footer-photo absolute inset-0 h-full w-full object-cover"
+          className="footer-photo absolute inset-0 z-0 h-full w-full object-cover"
         />
-        <div className="absolute inset-0 bg-forest-deep/55" aria-hidden="true" />
-        <div className="relative mx-auto flex h-full max-w-[90rem] items-end px-5 pb-12 md:px-12 md:pb-16">
+        <div className="absolute inset-0 z-10 bg-forest-deep/55" aria-hidden="true" />
+        <div className="relative z-20 mx-auto flex h-full max-w-[90rem] items-end px-5 pb-12 md:px-12 md:pb-16">
           <Reveal className="max-w-2xl">
             <p className="eyebrow text-gold">{FOOTER.eyebrow}</p>
             <p className="mt-4 font-display text-4xl leading-tight text-cream md:text-6xl">
