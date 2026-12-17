@@ -14,55 +14,141 @@ export type Database = {
   }
   public: {
     Tables: {
+      site_content: {
+        Row: {
+          body: string
+          created_at: string
+          id: string
+          image: string
+          image_alt: string
+          kind: string
+          photo_source: string
+          published: boolean
+          slug: string
+          summary: string
+          title: string
+        }
+        ComputedFields: never
+        Insert: {
+          body?: string
+          created_at?: string
+          id?: string
+          image?: string
+          image_alt?: string
+          kind: string
+          photo_source?: string
+          published?: boolean
+          slug: string
+          summary: string
+          title: string
+        }
+        Update: {
+          body?: string
+          created_at?: string
+          id?: string
+          image?: string
+          image_alt?: string
+          kind?: string
+          photo_source?: string
+          published?: boolean
+          slug?: string
+          summary?: string
+          title?: string
+        }
+        Relationships: []
+      }
       support_requests: {
         Row: {
+          assigned_to: string | null
           budget: string | null
           consent: boolean
           country: string
           created_at: string
+          decision: string
           details: string | null
           email: string
+          follow_up: string | null
           full_name: string
           id: string
+          is_test: boolean
           location_in_kenya: string
+          notification_status: string
           preferred_timing: string | null
+          quotation: string | null
+          reference: string | null
           reply_by: string
           service: string
+          status: string
           whatsapp: string | null
           who_to_visit: string
         }
         ComputedFields: never
         Insert: {
+          assigned_to?: string | null
           budget?: string | null
           consent?: boolean
           country: string
           created_at?: string
+          decision?: string
           details?: string | null
           email: string
+          follow_up?: string | null
           full_name: string
           id?: string
+          is_test?: boolean
           location_in_kenya: string
+          notification_status?: string
           preferred_timing?: string | null
+          quotation?: string | null
+          reference?: string | null
           reply_by?: string
           service: string
+          status?: string
           whatsapp?: string | null
           who_to_visit: string
         }
         Update: {
+          assigned_to?: string | null
           budget?: string | null
           consent?: boolean
           country?: string
           created_at?: string
+          decision?: string
           details?: string | null
           email?: string
+          follow_up?: string | null
           full_name?: string
           id?: string
+          is_test?: boolean
           location_in_kenya?: string
+          notification_status?: string
           preferred_timing?: string | null
+          quotation?: string | null
+          reference?: string | null
           reply_by?: string
           service?: string
+          status?: string
           whatsapp?: string | null
           who_to_visit?: string
+        }
+        Relationships: []
+      }
+      user_roles: {
+        Row: {
+          id: string
+          role: Database["public"]["Enums"]["app_role"]
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          id?: string
+          role: Database["public"]["Enums"]["app_role"]
+          user_id: string
+        }
+        Update: {
+          id?: string
+          role?: Database["public"]["Enums"]["app_role"]
+          user_id?: string
         }
         Relationships: []
       }
@@ -71,10 +157,16 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      [_ in never]: never
+      has_role: {
+        Args: {
+          _role: Database["public"]["Enums"]["app_role"]
+          _user_id: string
+        }
+        Returns: boolean
+      }
     }
     Enums: {
-      [_ in never]: never
+      app_role: "admin"
     }
     CompositeTypes: {
       [_ in never]: never
@@ -201,6 +293,8 @@ export type CompositeTypes<
 
 export const Constants = {
   public: {
-    Enums: {},
+    Enums: {
+      app_role: ["admin"],
+    },
   },
 } as const

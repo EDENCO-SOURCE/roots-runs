@@ -1,11 +1,14 @@
 import { createFileRoute, Link, notFound, type ErrorComponentProps } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { getPost, type Block } from "@/content/blog";
+import { type Block } from "@/content/blog";
 import { DISCLAIMER, EMAIL } from "@/content/site";
 
+import { postsOptions } from "@/lib/content.functions";
+
 export const Route = createFileRoute("/blog/$slug")({
-  loader: ({ params }) => {
-    const post = getPost(params.slug);
+  loader: async ({ params, context }) => {
+    const posts = await context.queryClient.ensureQueryData(postsOptions());
+    const post = posts.find(p => p.slug === params.slug);
     if (!post) throw notFound();
     return post;
   },

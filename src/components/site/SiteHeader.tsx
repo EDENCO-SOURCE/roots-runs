@@ -7,6 +7,8 @@ const PAGES = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
   { to: "/services", label: "How we help" },
+  { to: "/how-it-works", label: "How It Works" },
+  { to: "/faqs", label: "FAQs" },
   { to: "/blog", label: "Blog" },
   { to: "/contact", label: "Contact" },
 ] as const;

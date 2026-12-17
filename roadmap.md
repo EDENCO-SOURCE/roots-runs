@@ -1,9 +1,8 @@
 # Current tasks
-- [x] Give every photograph placement a distinct, source-verified real photo.
-- [x] Check image loading and duplication across every page.
-- [x] Apply restrained Villa Rosa Kempinski inspiration while preserving the forest-and-gold brand.
-- [x] Add distinct photos that directly support the family, bereavement and founder-story text.
-- [ ] Add factual FAQs and a distinct trust-led photo section to the homepage.
-- [ ] Reduce unnecessary first-screen media loading without changing the established hero design.
-- [ ] Resolve the missing sitemap finding once a public site address is available.
-- [ ] Remove the six unused photo files still sitting in src/assets (waiting on the owner's ok).
+- [ ] Apply homepage, eight service pages, information pages and WhatsApp changes.
+- [ ] Add guided validated enquiries, references and protected staff follow-up tools.
+- [ ] Add owner content editing and publication controls.
+- [ ] Verify mobile navigation, submission failure, saved reference and staff access.
+- [ ] Finish alert delivery and first administrator access (waiting on confirmed mailbox; administrator creation skipped at owner’s request).
+- [ ] Verify ownership, retention, subscriptions, public address and handover (waiting on owner facts and launch approval).
+- [ ] Perform five sign-off demonstrations in an isolated test environment (waiting on test environment and staff account).

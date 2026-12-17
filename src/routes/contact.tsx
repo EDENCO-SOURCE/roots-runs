@@ -7,7 +7,10 @@ const TITLE = "Start a request — Roots & Runs Diaspora Concierge";
 const DESCRIPTION =
   "Tell us who you would like us to look in on in Kenya, or what you would like taken care of. We reply within 24 hours.";
 
+import { z } from "zod";
+
 export const Route = createFileRoute("/contact")({
+  validateSearch: z.object({ service: z.string().optional() }),
   head: () => ({
     meta: [
       { title: TITLE },
@@ -22,6 +25,7 @@ export const Route = createFileRoute("/contact")({
 });
 
 function Contact() {
+  const { service } = Route.useSearch();
   return (
     <>
       <PageHero
@@ -50,7 +54,7 @@ function Contact() {
             support is non-medical.
           </p>
         </aside>
-        <RequestForm />
+        <RequestForm key={service ?? ""} selectedService={service ?? ""} />
       </section>
     </>
   );

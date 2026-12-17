@@ -6,7 +6,7 @@ export const submitRequest = createServerFn({ method: "POST" })
   .inputValidator((d) => requestSchema.parse(d))
   .handler(async ({ data }) => {
     const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
-    const { error } = await supabaseAdmin.from("support_requests").insert({
+    const { data: saved, error } = await supabaseAdmin.from("support_requests").insert({
       full_name: data.fullName,
       country: data.country,
       email: data.email,
@@ -19,10 +19,11 @@ export const submitRequest = createServerFn({ method: "POST" })
       budget: data.budget || null,
       details: data.details || null,
       consent: data.consent,
-    });
+    }).select("reference").single();
     if (error) {
       console.error("support_requests insert failed", error.message);
       return { ok: false as const };
     }
-    return { ok: true as const };
+    if (!saved) return { ok: false as const };
+    return { ok: true as const, reference: saved.reference };
   });

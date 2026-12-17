@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { DISCLAIMER, EMAIL, FOOTER, photos } from "@/content/site";
+import { DISCLAIMER, EMAIL, FOOTER, photos, whatsappLink, WHATSAPP_NUMBER } from "@/content/site";
 import { PRIVACY_POST } from "@/content/blog";
 import { Wordmark } from "./Wordmark";
 import { Reveal } from "./Reveal";
@@ -46,6 +46,9 @@ export function SiteFooter() {
             <ul className="mt-5 space-y-3 text-sm text-cream/85">
               <li><Link to="/about" className="hover:text-gold">About</Link></li>
               <li><Link to="/services" className="hover:text-gold">How we help</Link></li>
+              <li><Link to="/how-it-works" className="hover:text-gold">How It Works</Link></li>
+              <li><Link to="/packages-and-quotations" className="hover:text-gold">Packages and Quotations</Link></li>
+              <li><Link to="/faqs" className="hover:text-gold">FAQs</Link></li>
               <li><Link to="/blog" className="hover:text-gold">Blog</Link></li>
               <li><Link to="/contact" className="hover:text-gold">Start a request</Link></li>
             </ul>
@@ -58,6 +61,7 @@ export function SiteFooter() {
                   How we protect your family’s privacy
                 </Link>
               </li>
+              <li><Link to="/trust-and-safety" className="hover:text-gold">Trust and Safety</Link></li>
               <li><Link to="/privacy" className="hover:text-gold">Privacy policy</Link></li>
               <li><Link to="/terms" className="hover:text-gold">Terms of service</Link></li>
             </ul>
@@ -70,6 +74,7 @@ export function SiteFooter() {
             >
               {EMAIL}
             </a>
+            <a href={whatsappLink()} target="_blank" rel="noreferrer" className="mt-4 block text-sm underline">Chat on WhatsApp · {WHATSAPP_NUMBER}</a>
           </div>
         </div>
         <p className="mt-14 border-t border-cream/15 pt-8 text-xs leading-relaxed text-cream/60">

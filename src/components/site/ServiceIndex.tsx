@@ -7,7 +7,7 @@ export function ServiceIndex() {
     <div className="grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
       {SERVICES.map((service) => (
         <article key={service.slug} className="group border-b border-forest/20 pb-7">
-          <Link to="/services" hash={service.slug} className="block">
+          <Link to="/services/$slug" params={{ slug: service.slug }} className="block">
 
             <h3 className="mt-6 font-display text-3xl font-medium leading-tight text-forest">
               {service.title}

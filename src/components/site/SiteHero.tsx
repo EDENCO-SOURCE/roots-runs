@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, Pause, Play } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import { HOME_HERO, images } from "@/content/site";
+import { HOME_HERO, images, whatsappLink } from "@/content/site";
 
 export function SiteHero() {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -54,11 +54,13 @@ export function SiteHero() {
           <h1 className="mt-6 font-display text-5xl font-medium leading-[1.02] tracking-[-0.035em] md:text-7xl">
             {HOME_HERO.title}
           </h1>
+          <p className="mt-5 text-xl font-medium">{HOME_HERO.tagline}</p>
           <p className="mt-7 text-lg leading-relaxed text-cream">{HOME_HERO.lede}</p>
           <div className="mt-9 flex flex-wrap gap-3">
             <Link to="/contact" className="btn btn-gold">{HOME_HERO.primaryLabel} <ArrowRight /></Link>
-            <Link to="/services" className="btn btn-line-light">{HOME_HERO.secondaryLabel}</Link>
+            <a href={whatsappLink()} target="_blank" rel="noreferrer" className="btn btn-line-light bg-forest-deep/60">{HOME_HERO.secondaryLabel}</a>
           </div>
+          <ul className="mt-7 flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium">{HOME_HERO.highlights.map((text) => <li key={text}>{text}</li>)}</ul>
         </div>
       </div>
       <button

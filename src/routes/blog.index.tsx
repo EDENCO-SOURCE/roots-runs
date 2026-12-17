@@ -3,14 +3,20 @@ import { ArrowUpRight } from "lucide-react";
 import { PageHero } from "@/components/site/PageHero";
 import { Reveal } from "@/components/site/Reveal";
 import { CtaBand } from "@/components/site/CtaBand";
-import { CATEGORIES, POSTS } from "@/content/blog";
+import { CATEGORIES } from "@/content/blog";
 import { EMAIL, photos } from "@/content/site";
+
+import { postsOptions } from "@/lib/content.functions";
+import { useSuspenseQuery } from "@tanstack/react-query";
 
 const TITLE = "Blog — Roots & Runs Diaspora Concierge";
 const DESCRIPTION =
   "Honest guidance for caring from a distance, written by the team who show up for your family in Kenya.";
 
 export const Route = createFileRoute("/blog/")({
+  loader: ({context}) => context.queryClient.ensureQueryData(postsOptions()).then(() => undefined),
+  errorComponent: () => <p className="px-5 py-40">Blog posts could not be loaded. Please refresh to retry.</p>,
+  notFoundComponent: () => <p>Page not found.</p>,
   head: () => ({
     meta: [
       { title: TITLE },
@@ -25,6 +31,7 @@ export const Route = createFileRoute("/blog/")({
 });
 
 function Blog() {
+  const {data:posts}=useSuspenseQuery(postsOptions());
   return (
     <>
       <PageHero
@@ -40,7 +47,7 @@ function Blog() {
           <p className="eyebrow text-gold-deep">Start here</p>
         </Reveal>
         <ul className="mt-8 border-t border-forest/20">
-          {POSTS.map((p, i) => (
+          {posts.map((p, i) => (
             <li key={p.slug} className="border-b border-forest/20">
               <Reveal delay={i * 100}>
                 <Link

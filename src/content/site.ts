@@ -60,10 +60,12 @@ export const images = { familyVideo };
 
 export const HOME_HERO = {
   eyebrow: "Diaspora concierge · Kenya",
-  title: "Your trusted hands back home.",
+  title: "When you can’t be there, we can.",
+  tagline: "Your trusted hands back home.",
+  highlights: ["All 47 counties", "Replies within 24 hours", "Personalised quotations"],
   lede: "Someone kind to sit with your mother, visit your child at school or look in on the house, when you cannot be there yourself. Made for Kenyans living, working or studying abroad.",
-  primaryLabel: "Request support",
-  secondaryLabel: "Explore our services",
+  primaryLabel: "Request a Service",
+  secondaryLabel: "Chat on WhatsApp",
 };
 
 export const FOOTER = {
@@ -151,10 +153,10 @@ export const SERVICES: Service[] = [
     note: "Our school visits are a friendly, supportive presence. We do not provide academic, medical or counselling services, we do not replace a parent or guardian, and we always work within each school’s policies.",
   },
   {
-    slug: "gifts-and-deliveries",
-    title: "Gifts & Deliveries",
+    slug: "gifts-and-celebrations",
+    title: "Gifts and Celebrations",
     summary:
-      "Flowers, a cake, a hamper or a note in your own words, chosen around your budget and delivered on the day that matters. For birthdays, anniversaries, thanksgiving, or simply because you miss them.",
+      "Flowers, a cake, a hamper or a note in your own words, chosen around your budget and delivered on the day that matters. For birthdays, anniversaries, graduations, weddings, baby showers, thanksgiving, or simply because you miss them.",
     image: photos.gifts.src,
     imageAlt: photos.gifts.alt,
   },
@@ -219,28 +221,6 @@ export const SERVICES: Service[] = [
           "Hand over your contribution or support in person",
           "Mark memorials and anniversaries with a visit or flowers",
           "Oversee gravesite care or a headstone, as agreed",
-        ],
-      },
-    ],
-  },
-  {
-    slug: "special-occasions",
-    title: "Special Occasions",
-    summary:
-      "Birthdays, graduations and weddings still come round while you are away. Tell us what would make your loved one smile, and we will take care of the details.",
-    image: photos.occasions.src,
-    imageAlt: photos.occasions.alt,
-    heading: "Celebrate the moments that matter, even from afar.",
-    lists: [
-      {
-        title: "We can help with",
-        items: [
-          "Baby showers for loved ones back home",
-          "Birthdays and anniversaries, at home or at boarding school",
-          "Graduations, prize days and achievements",
-          "Back-to-school and end-of-term surprises for your child",
-          "Weddings and family celebrations",
-          "Thoughtful surprises and personalised messages",
         ],
       },
     ],
@@ -331,3 +311,8 @@ export const VETTING = [
   "We ask for police clearance (a Kenyan certificate of good conduct).",
   "We tell you the visitor’s name before they arrive.",
 ];
+
+export const WHATSAPP_NUMBER = "+254 701 346 466";
+export function whatsappLink(service = "a service") {
+  return `https://wa.me/254701346466?text=${encodeURIComponent(`Hello Roots & Runs, I would like to enquire about ${service}. Please help me arrange a personalised quotation.`)}`;
+}
