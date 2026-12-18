@@ -26,3 +26,22 @@ export const FORM_FIELDS = [
  {key:'fullName', label:'Your name',step:0}, {key:'country', label:'Country you live in',step:0}, {key:'email', label:'Email',step:0}, {key:'whatsapp', label:'WhatsApp number (with country code)',step:0},
  {key:'whoToVisit', label:'Who should we visit, or what needs doing?',step:1}, {key:'location', label:'Location in Kenya',step:1}, {key:'service', label:'Service needed',step:1}, {key:'timing', label:'Preferred timing',step:1}, {key:'budget', label:'Budget (optional)',step:1}, {key:'details', label:'Anything else we should know (optional)',step:1},
 ] as const;
+
+export const STAFF_UI = {
+  signIn: 'Sign in with Google', signInFailed: 'Sign-in did not complete. Please try again.', signOut: 'Sign out', signedInAs: 'Signed in as',
+  loading: 'Loading…', loadFailed: 'This could not be loaded. Please refresh and try again.',
+  tabs: { enquiries: 'Enquiries', content: 'Website content' },
+  allStatuses: 'All statuses', filter: 'Show', none: 'No enquiries here yet.', more: 'Show more', of: 'of', test: 'Test',
+  statuses: { new: 'New', assigned: 'Assigned', 'following-up': 'Following up', quoted: 'Quoted', closed: 'Closed' },
+  decisions: { pending: 'Pending', accepted: 'Accepted', declined: 'Declined' },
+  fields: { status: 'Status', assigned: 'Assigned to', followUp: 'Follow-up notes', quotation: 'Quotation', decision: 'Client decision', email: 'Email', whatsapp: 'WhatsApp', replyBy: 'Reply by', country: 'Country', who: 'Who or what', location: 'Location in Kenya', timing: 'Preferred timing', budget: 'Budget', details: 'Details', received: 'Received' },
+  save: 'Save', saving: 'Saving…', saved: 'Saved.', saveFailed: 'Not saved. Please try again.',
+  content: {
+    newItem: 'New item', startFrom: 'Start from an existing page', choose: 'Choose…', kind: 'Type', service: 'Service', blog: 'Blog post',
+    slug: 'Web address name', slugHint: 'Lowercase words joined by hyphens. Using the name of an existing page replaces its wording.',
+    title: 'Title', summary: 'Short summary', body: 'Main text (leave a blank line between paragraphs)',
+    image: 'Photo link', imageHint: 'Leave empty to keep the current photograph. Use only real, source-verified photographs.',
+    imageAlt: 'Photo description', source: 'Photo source', published: 'Published on the website', draft: 'Draft', live: 'Published',
+    edit: 'Edit', remove: 'Delete', confirmRemove: 'Delete this item? The page returns to its original wording.', none: 'No edited content yet.', cancel: 'Cancel',
+  },
+} as const;

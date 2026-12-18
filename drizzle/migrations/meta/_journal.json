@@ -15,6 +15,13 @@
       "when": 1797481735427,
       "tag": "0001_staff_policy_query_efficiency",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797562317431,
+      "tag": "0002_staff_dashboard_access",
+      "breakpoints": true
     }
   ]
 }
