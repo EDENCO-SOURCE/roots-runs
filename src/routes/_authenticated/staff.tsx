@@ -190,7 +190,7 @@ type Draft = { id: string | null; kind: string; slug: string; title: string; sum
 const EMPTY: Draft = { id: null, kind: 'service', slug: '', title: '', summary: '', body: '', image: '', image_alt: '', photo_source: '', published: false };
 const blockText = (block: object) => { const value = (block as { text?: unknown }).text; return typeof value === 'string' ? value : ''; };
 const EXISTING: Draft[] = [
-  ...SERVICES.map((s) => ({ ...EMPTY, kind: 'service', slug: s.slug, title: s.title, summary: s.summary, body: s.intro.join('\n\n') })),
+  ...SERVICES.map((s) => ({ ...EMPTY, kind: 'service', slug: s.slug, title: s.title, summary: s.summary, body: (s.intro ?? []).join('\n\n') })),
   ...POSTS.map((p) => ({ ...EMPTY, kind: 'blog', slug: p.slug, title: p.title, summary: p.excerpt, body: p.blocks.map(blockText).filter(Boolean).join('\n\n') })),
 ];
 
