@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { DISCLAIMER, EMAIL, FOOTER, photos, whatsappLink, WHATSAPP_NUMBER } from "@/content/site";
+import { DISCLAIMER, EMAIL, FOOTER, SERVICES_LABEL, photos, whatsappLink, WHATSAPP_NUMBER } from "@/content/site";
 import { PRIVACY_POST } from "@/content/blog";
 import { Wordmark } from "./Wordmark";
 import { Reveal } from "./Reveal";
@@ -45,7 +45,7 @@ export function SiteFooter() {
             <p className="eyebrow text-gold">Explore</p>
             <ul className="mt-5 space-y-3 text-sm text-cream/85">
               <li><Link to="/about" className="hover:text-gold">About</Link></li>
-              <li><Link to="/services" className="hover:text-gold">How we help</Link></li>
+              <li><Link to="/services" className="hover:text-gold">{SERVICES_LABEL}</Link></li>
               <li><Link to="/how-it-works" className="hover:text-gold">How It Works</Link></li>
               <li><Link to="/packages-and-quotations" className="hover:text-gold">Packages and Quotations</Link></li>
               <li><Link to="/faqs" className="hover:text-gold">FAQs</Link></li>

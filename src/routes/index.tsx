@@ -4,7 +4,7 @@ import { SiteHero } from "@/components/site/SiteHero";
 import { Reveal } from "@/components/site/Reveal";
 import { ServiceIndex } from "@/components/site/ServiceIndex";
 import { CtaBand } from "@/components/site/CtaBand";
-import { NEEDS, REASONS, STEPS, photos } from "@/content/site";
+import { NEEDS, REASONS, STEPS, photos, SERVICES_LABEL, SERVICES_LINK_LABEL } from "@/content/site";
 import { POSTS } from "@/content/blog";
 
 const TITLE = "Roots & Runs Diaspora Concierge — Your trusted hands back home";
@@ -95,13 +95,13 @@ function Index() {
       <section className="mx-auto max-w-[90rem] px-5 py-24 md:px-12 md:py-36">
         <Reveal className="mb-14 flex flex-wrap items-end justify-between gap-6 md:mb-20">
           <div>
-            <p className="eyebrow text-gold-deep">How we help</p>
+            <p className="eyebrow text-gold-deep">{SERVICES_LABEL}</p>
             <h2 className="mt-5 font-display text-5xl font-medium leading-[1.04] text-forest md:text-7xl">
               Care for your loved ones
             </h2>
           </div>
           <Link to="/services" className="btn btn-line-dark">
-            See how we help <ArrowRight />
+            {SERVICES_LINK_LABEL} <ArrowRight />
           </Link>
         </Reveal>
         <ServiceIndex />

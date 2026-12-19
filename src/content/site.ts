@@ -79,6 +79,8 @@ export const FOOTER = {
 };
 
 export const EMAIL = "hello@rootsandruns.africa";
+export const SERVICES_LABEL = "Services";
+export const SERVICES_LINK_LABEL = "See services";
 export const BRAND = "Roots & Runs Diaspora Concierge";
 export const DISCLAIMER =
   "Our support is non-medical and does not replace professional healthcare or emergency services. School visits are arranged with parental authorisation and in line with each school’s policies. Roots & Runs serves Kenyans living outside Kenya.";

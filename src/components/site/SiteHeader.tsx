@@ -1,12 +1,13 @@
 import { Link, useLocation } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
+import { SERVICES_LABEL } from "@/content/site";
 import { Wordmark } from "./Wordmark";
 
 const PAGES = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
-  { to: "/services", label: "How we help" },
+  { to: "/services", label: SERVICES_LABEL },
   { to: "/how-it-works", label: "How It Works" },
   { to: "/faqs", label: "FAQs" },
   { to: "/blog", label: "Blog" },

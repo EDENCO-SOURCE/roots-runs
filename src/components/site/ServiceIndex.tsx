@@ -8,7 +8,7 @@ export function ServiceIndex() {
       {SERVICES.map((service) => (
         <article key={service.slug} className="group border-b border-forest/20 pb-7">
           <Link to="/services/$slug" params={{ slug: service.slug }} className="block">
-
+            <img src={service.image} alt={service.imageAlt} width={1536} height={1024} loading="lazy" decoding="async" className="aspect-[3/2] w-full object-cover" />
             <h3 className="mt-6 font-display text-3xl font-medium leading-tight text-forest">
               {service.title}
             </h3>

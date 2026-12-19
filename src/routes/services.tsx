@@ -3,11 +3,11 @@ import { ArrowRight } from "lucide-react";
 import { PageHero } from "@/components/site/PageHero";
 import { Reveal } from "@/components/site/Reveal";
 import { CtaBand } from "@/components/site/CtaBand";
-import { STEPS, photos } from "@/content/site";
+import { STEPS, photos, SERVICES_LABEL } from "@/content/site";
 import { servicesOptions } from "@/lib/content.functions";
 import { useSuspenseQuery } from "@tanstack/react-query";
 
-const TITLE = "How we help — Roots & Runs Diaspora Concierge";
+const TITLE = `${SERVICES_LABEL} — Roots & Runs Diaspora Concierge`;
 const DESCRIPTION =
   "Hospital and home visits, family check-ins, boarding school visits, gifts, errands, property checks, bereavement visits and special occasions across Kenya.";
 
@@ -33,7 +33,7 @@ function Services() {
   return (
     <>
       <PageHero
-        eyebrow="How we help"
+        eyebrow={SERVICES_LABEL}
         title="Care for your loved ones"
         lede="One-off or ongoing, across all counties in Kenya. Every request is agreed with you first, carried out with kindness, and followed by a clear update."
         image={photos.servicesHero.src}
@@ -57,6 +57,9 @@ function Services() {
       <section className="mx-auto max-w-[90rem] px-5 py-20 md:px-12">
         <div className="grid gap-10 md:grid-cols-2">
           {services.map(s => <article key={s.slug} className="border-b border-forest/20 pb-8">
+            <Link to="/services/$slug" params={{slug:s.slug}} className="mb-6 block">
+              <img src={s.image} alt={s.imageAlt} width={1536} height={1024} loading="lazy" decoding="async" className="aspect-[3/2] w-full object-cover" />
+            </Link>
             <h2 className="font-display text-3xl text-forest">{s.title}</h2>
             <p className="mt-4 leading-relaxed text-muted-foreground">{s.summary}</p>
             <Link to="/services/$slug" params={{slug:s.slug}} className="btn btn-line-dark mt-6">Explore service <ArrowRight/></Link>

@@ -33,7 +33,7 @@ use the editor.
 
 - All site wording lives in `src/content/` (site.ts, blog.ts); routes and components only lay it out. Why: the owner's copy is edited in one place.
 - Use only source-verified photography, with origins recorded in `src/assets/PHOTO_SOURCES.md`; all media are plain files in `src/assets/`, never Lovable asset pointers. Why: no AI-generated images; the owner deploys on Vercel.
-- Reserve each photograph for one placement across the site; service previews and blog indexes use text, not duplicated detail-page photos. Why: the owner prohibits repeated images.
+- Service navigation cards show their matching service photograph on the homepage and Services page; blog indexes remain text-only. Why: the owner wants visual service navigation.
 - Brand colours, fonts, button and motion classes are tokens/classes in `src/styles.css`; flat colours only and `--radius` stays 0. Why: no gradients, sharp edges.
 - Shared page furniture is in `src/components/site/`; header and footer are mounted once in `src/routes/__root.tsx`, and secondary page introductions use bright backgrounds with forest-coloured text. The homepage header is transparent over the video with cream lettering; its mobile menu stays opaque for readability.
 - The homepage uses one edge-to-edge family video with a pause control, unboxed cream text and a flat translucent overlay for contrast and plain service cards; do not reintroduce rotating slides or multi-panel navigation. Why: the owner wants the simple, photo-led pattern of the reference sites.
