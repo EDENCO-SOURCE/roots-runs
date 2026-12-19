@@ -2,7 +2,7 @@ import { createServerFn } from '@tanstack/react-start';
 import { createClient } from '@supabase/supabase-js';
 import { z } from 'zod';
 import type { Database } from '@/integrations/supabase/types';
-import { SERVICES } from '@/content/site';
+import { SERVICES, type Service } from '@/content/site';
 import { POSTS } from '@/content/blog';
 
 export const readContent = createServerFn({method:'GET'}).inputValidator((d)=>z.object({kind:z.enum(['service','blog']),slug:z.string().optional()}).parse(d)).handler(async({data})=>{
@@ -14,7 +14,7 @@ export const readContent = createServerFn({method:'GET'}).inputValidator((d)=>z.
   if(error)throw new Error('Website content could not be loaded. Please try again.');
   return rows ?? [];
 });
-export const servicesOptions = () => ({queryKey:['services'],queryFn:async()=>{
+export const servicesOptions = () => ({queryKey:['services'],queryFn:async(): Promise<Service[]>=>{
   const rows=await readContent({data:{kind:'service'}});
   const updated=SERVICES.map(s=>{const row=rows.find(r=>r.slug===s.slug);return row?{...s,title:row.title,summary:row.summary,intro:row.body.split('\n\n').filter(Boolean),image:row.image||s.image,imageAlt:row.image_alt||s.imageAlt}:s;});
   return [...updated,...rows.filter(r=>!SERVICES.some(s=>s.slug===r.slug)).map(r=>({slug:r.slug,title:r.title,summary:r.summary,intro:r.body.split('\n\n').filter(Boolean),image:r.image,imageAlt:r.image_alt}))];
