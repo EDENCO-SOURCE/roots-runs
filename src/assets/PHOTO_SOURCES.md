@@ -36,3 +36,7 @@ Photographs added in December 2026 are downloaded from Pexels, not AI-generated.
 ## Footer photograph (Wikimedia Commons)
 
 - `homeland.webp`: https://commons.wikimedia.org/wiki/File:Tea_farming_in_Kericho_03.JPG (photograph by Ahero dala, CC BY-SA 4.0, cropped; credited in the footer)
+
+## Owner-supplied photographs (December 2026)
+
+Supplied by the owner as stock images: `hospital.webp`, `family.webp`, `gifts.webp`, `school.webp`, `property.webp`, `errands.webp`, `bereavement.webp`, `personal.webp`, `homeCare.webp`. All photographs are now plain files in `src/assets/` (no hosted asset pointers), so the site can be deployed on Vercel.

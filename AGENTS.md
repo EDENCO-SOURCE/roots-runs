@@ -32,7 +32,7 @@ use the editor.
 ## Project rules
 
 - All site wording lives in `src/content/` (site.ts, blog.ts); routes and components only lay it out. Why: the owner's copy is edited in one place.
-- Use only source-verified photography, with origins recorded in `src/assets/PHOTO_SOURCES.md`; new downloaded media uses asset pointers. Why: no AI-generated images.
+- Use only source-verified photography, with origins recorded in `src/assets/PHOTO_SOURCES.md`; all media are plain files in `src/assets/`, never Lovable asset pointers. Why: no AI-generated images; the owner deploys on Vercel.
 - Reserve each photograph for one placement across the site; service previews and blog indexes use text, not duplicated detail-page photos. Why: the owner prohibits repeated images.
 - Brand colours, fonts, button and motion classes are tokens/classes in `src/styles.css`; flat colours only and `--radius` stays 0. Why: no gradients, sharp edges.
 - Shared page furniture is in `src/components/site/`; header and footer are mounted once in `src/routes/__root.tsx`, and secondary page introductions use bright backgrounds with forest-coloured text. The homepage header is transparent over the video with cream lettering; its mobile menu stays opaque for readability.

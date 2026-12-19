@@ -1,59 +1,59 @@
-import contactHeroAsset from "@/assets/contactHero.webp.asset.json";
-import termsHeroAsset from "@/assets/termsHero.webp.asset.json";
-import videoPosterAsset from "@/assets/videoPoster.webp.asset.json";
+import contactHeroAsset from "@/assets/contactHero.webp";
+import termsHeroAsset from "@/assets/termsHero.webp";
+import videoPosterAsset from "@/assets/videoPoster.webp";
 import familyVideo from "@/assets/family-visit.mp4";
 import visitFamiliesPhoto from "@/assets/hero-visit.webp";
 import flowersNotePhoto from "@/assets/flowers-note.webp";
 import teaPhoto from "@/assets/hands-tea.webp";
-import homeCareAsset from "@/assets/homeCare.webp.asset.json";
-import homeSupportAsset from "@/assets/homeSupport.webp.asset.json";
-import aboutHeroAsset from "@/assets/aboutHero.webp.asset.json";
-import aboutStoryAsset from "@/assets/aboutStory.webp.asset.json";
-import servicesHeroAsset from "@/assets/servicesHero.webp.asset.json";
-import blogHeroAsset from "@/assets/blogHero.webp.asset.json";
-import privacyHeroAsset from "@/assets/privacyHero.webp.asset.json";
-import hospitalAsset from "@/assets/hospital.webp.asset.json";
-import familyAsset from "@/assets/family.webp.asset.json";
-import schoolAsset from "@/assets/school.webp.asset.json";
-import giftsAsset from "@/assets/gifts.webp.asset.json";
-import errandsAsset from "@/assets/errands.webp.asset.json";
-import propertyAsset from "@/assets/property.webp.asset.json";
-import bereavementAsset from "@/assets/bereavement.webp.asset.json";
-import occasionsAsset from "@/assets/occasions.webp.asset.json";
-import personalAsset from "@/assets/personal.webp.asset.json";
-import storyPostAsset from "@/assets/storyPost.webp.asset.json";
-import privacyPostAsset from "@/assets/privacyPost.webp.asset.json";
-import lossPostAsset from "@/assets/lossPost.webp.asset.json";
-import homelandAsset from "@/assets/homeland.webp.asset.json";
+import homeCareAsset from "@/assets/homeCare.webp";
+import homeSupportAsset from "@/assets/homeSupport.webp";
+import aboutHeroAsset from "@/assets/aboutHero.webp";
+import aboutStoryAsset from "@/assets/aboutStory.webp";
+import servicesHeroAsset from "@/assets/servicesHero.webp";
+import blogHeroAsset from "@/assets/blogHero.webp";
+import privacyHeroAsset from "@/assets/privacyHero.webp";
+import hospitalAsset from "@/assets/hospital.webp";
+import familyAsset from "@/assets/family.webp";
+import schoolAsset from "@/assets/school.webp";
+import giftsAsset from "@/assets/gifts.webp";
+import errandsAsset from "@/assets/errands.webp";
+import propertyAsset from "@/assets/property.webp";
+import bereavementAsset from "@/assets/bereavement.webp";
+import occasionsAsset from "@/assets/occasions.webp";
+import personalAsset from "@/assets/personal.webp";
+import storyPostAsset from "@/assets/storyPost.webp";
+import privacyPostAsset from "@/assets/privacyPost.webp";
+import lossPostAsset from "@/assets/lossPost.webp";
+import homelandAsset from "@/assets/homeland.webp";
 
 export const photos = {
-  contactHero: { src: contactHeroAsset.url, alt: "A volunteer holding a baby at the Lagos Food Bank" },
-  termsHero: { src: termsHeroAsset.url, alt: "A woman holding bags of food outdoors" },
-  videoPoster: { src: videoPosterAsset.url, alt: "A smiling multigenerational family posing together" },
+  contactHero: { src: contactHeroAsset, alt: "A volunteer holding a baby at the Lagos Food Bank" },
+  termsHero: { src: termsHeroAsset, alt: "A woman holding bags of food outdoors" },
+  videoPoster: { src: videoPosterAsset, alt: "A smiling multigenerational family posing together" },
   familyVisit: { src: visitFamiliesPhoto, alt: "Three generations of African women together" },
   flowersNote: { src: flowersNotePhoto, alt: "A bouquet of soft pink flowers" },
   tea: { src: teaPhoto, alt: "A teapot pouring tea into a cup" },
 
-  homeCare: { src: homeCareAsset.url, alt: "A woman helping a senior man with groceries at home" },
-  homeSupport: { src: homeSupportAsset.url, alt: "A family holding hands together indoors" },
-  aboutHero: { src: aboutHeroAsset.url, alt: "Adults and children celebrating outdoors in traditional attire" },
-  aboutStory: { src: aboutStoryAsset.url, alt: "A child hugging their mother at home" },
-  servicesHero: { src: servicesHeroAsset.url, alt: "A family enjoying time together in colourful traditional clothing" },
-  blogHero: { src: blogHeroAsset.url, alt: "A smiling young man holding books in a library" },
-  privacyHero: { src: privacyHeroAsset.url, alt: "A mother and son sharing a hug indoors" },
-  hospital: { src: hospitalAsset.url, alt: "Volunteers offering practical support to an older person outdoors" },
-  family: { src: familyAsset.url, alt: "A smiling senior Samburu woman wearing traditional beadwork in Kenya" },
-  school: { src: schoolAsset.url, alt: "A student holding a laptop outside a building" },
-  gifts: { src: giftsAsset.url, alt: "A customer receiving a delivery at home" },
-  errands: { src: errandsAsset.url, alt: "A woman in traditional dress selling fresh tomatoes at a market" },
-  property: { src: propertyAsset.url, alt: "A senior woman sitting outside a village home" },
-  bereavement: { src: bereavementAsset.url, alt: "Women and a child gathered together in traditional attire indoors" },
-  occasions: { src: occasionsAsset.url, alt: "A family gathered outdoors for a celebration" },
-  personal: { src: personalAsset.url, alt: "A smiling team volunteering together outdoors" },
-  storyPost: { src: storyPostAsset.url, alt: "A smiling family sharing a joyful moment in traditional attire" },
-  privacyPost: { src: privacyPostAsset.url, alt: "Family hands held together in a black and white photograph" },
-  homeland: { src: homelandAsset.url, alt: "Rolling green tea fields and trees in Kericho, Kenya" },
-  lossPost: { src: lossPostAsset.url, alt: "A family standing together outdoors in colourful attire" },
+  homeCare: { src: homeCareAsset, alt: "A team member checking a grocery receipt beside a basket of vegetables" },
+  homeSupport: { src: homeSupportAsset, alt: "A family holding hands together indoors" },
+  aboutHero: { src: aboutHeroAsset, alt: "Adults and children celebrating outdoors in traditional attire" },
+  aboutStory: { src: aboutStoryAsset, alt: "A child hugging their mother at home" },
+  servicesHero: { src: servicesHeroAsset, alt: "A family enjoying time together in colourful traditional clothing" },
+  blogHero: { src: blogHeroAsset, alt: "A smiling young man holding books in a library" },
+  privacyHero: { src: privacyHeroAsset, alt: "A mother and son sharing a hug indoors" },
+  hospital: { src: hospitalAsset, alt: "A visitor sitting at the bedside of an older woman in hospital" },
+  family: { src: familyAsset, alt: "A visitor sharing tea and laughter with an older man on his veranda" },
+  school: { src: schoolAsset, alt: "A visitor sitting with a student at school with supplies on the table" },
+  gifts: { src: giftsAsset, alt: "A woman receiving a gift box with flowers at her front door" },
+  errands: { src: errandsAsset, alt: "A team member unpacking a basket of fresh groceries in a kitchen" },
+  property: { src: propertyAsset, alt: "A team member photographing a house from the gate" },
+  bereavement: { src: bereavementAsset, alt: "A woman laying white lilies at a graveside" },
+  occasions: { src: occasionsAsset, alt: "A family gathered outdoors for a celebration" },
+  personal: { src: personalAsset, alt: "A team member preparing a bedroom with flowers, fruit and a welcome note" },
+  storyPost: { src: storyPostAsset, alt: "A smiling family sharing a joyful moment in traditional attire" },
+  privacyPost: { src: privacyPostAsset, alt: "Family hands held together in a black and white photograph" },
+  homeland: { src: homelandAsset, alt: "Rolling green tea fields and trees in Kericho, Kenya" },
+  lossPost: { src: lossPostAsset, alt: "A family standing together outdoors in colourful attire" },
 };
 
 export const images = { familyVideo };

@@ -15,11 +15,11 @@ export const readContent = createServerFn({method:'GET'}).inputValidator((d)=>z.
   return rows ?? [];
 });
 export const servicesOptions = () => ({queryKey:['services'],queryFn:async(): Promise<Service[]>=>{
-  const rows=await readContent({data:{kind:'service'}});
+  const rows=await readContent({data:{kind:'service'}}).catch(()=>[]);
   const updated=SERVICES.map(s=>{const row=rows.find(r=>r.slug===s.slug);return row?{...s,title:row.title,summary:row.summary,intro:row.body.split('\n\n').filter(Boolean),image:row.image||s.image,imageAlt:row.image_alt||s.imageAlt}:s;});
   return [...updated,...rows.filter(r=>!SERVICES.some(s=>s.slug===r.slug)).map(r=>({slug:r.slug,title:r.title,summary:r.summary,intro:r.body.split('\n\n').filter(Boolean),image:r.image,imageAlt:r.image_alt}))];
 }});
 export const postsOptions = () => ({queryKey:['posts'],queryFn:async()=>{
-  const rows=await readContent({data:{kind:'blog'}});
+  const rows=await readContent({data:{kind:'blog'}}).catch(()=>[]);
   return [...POSTS.map(p=>{const r=rows.find(x=>x.slug===p.slug);return r?{...p,title:r.title,excerpt:r.summary,image:r.image||p.image,imageAlt:r.image_alt||p.imageAlt,blocks:r.body.split('\n\n').filter(Boolean).map(text=>({t:'p' as const,text}))}:p;}),...rows.filter(r=>!POSTS.some(p=>p.slug===r.slug)).map(r=>({slug:r.slug,title:r.title,excerpt:r.summary,image:r.image,imageAlt:r.image_alt,category:'From our team',minutes:Math.max(1,Math.ceil(r.body.split(/\s+/).length/200)),date:r.created_at.slice(0,10),blocks:r.body.split('\n\n').filter(Boolean).map(text=>({t:'p' as const,text})),cta:{text:'Let us be your hands back home.',label:'Request a Service'}}))];
 }});

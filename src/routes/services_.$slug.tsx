@@ -4,7 +4,7 @@ import { PageHero } from '@/components/site/PageHero';
 import { whatsappLink, DISCLAIMER } from '@/content/site';
 export const Route = createFileRoute('/services_/$slug')({
  loader:async({params,context})=>{const services=await context.queryClient.ensureQueryData(servicesOptions());const service=services.find(s=>s.slug===params.slug);if(!service)throw notFound();return service;},
- head:({loaderData:s})=>({meta:[{title:s?`${s.title} — Roots & Runs`:'Service not found — Roots & Runs'},{name:'description',content:s?.summary??''},{property:'og:title',content:s?.title??'Roots & Runs'},{property:'og:description',content:s?.summary??''},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'},...(s?.image?[{property:'og:image',content:s.image},{name:'twitter:image',content:s.image}]:[])]}),
+ head:({loaderData:s})=>({meta:[{title:s?`${s.title} — Roots & Runs`:'Service not found — Roots & Runs'},{name:'description',content:s?.summary??''},{property:'og:title',content:s?.title??'Roots & Runs'},{property:'og:description',content:s?.summary??''},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),
  component:ServicePage,
  notFoundComponent:()=> <div className="px-5 py-40"><h1>Service not found</h1><Link to="/services">See our services</Link></div>,
  errorComponent:()=> <p className="px-5 py-40">This service could not be loaded. Please refresh to retry.</p>,
