@@ -78,7 +78,7 @@ export const FOOTER = {
   photoCreditUrl: "https://commons.wikimedia.org/wiki/File:Tea_farming_in_Kericho_03.JPG",
 };
 
-export const EMAIL = "hello@rootsandruns.africa";
+export const EMAIL = "hello@rootsnrunsconcierge.africa";
 export const SERVICES_LABEL = "Services";
 export const SERVICES_LINK_LABEL = "See services";
 export const BRAND = "Roots & Runs Diaspora Concierge";
