@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { PageHero } from "@/components/site/PageHero";
 import { Reveal } from "@/components/site/Reveal";
 import { CtaBand } from "@/components/site/CtaBand";
-import { EMAIL, VALUES, VETTING, photos } from "@/content/site";
+import { EMAIL, TEAM_COPY, VALUES, VETTING, photos } from "@/content/site";
 
 const TITLE = "About — Roots & Runs Diaspora Concierge";
 const DESCRIPTION =
@@ -48,22 +48,13 @@ function About() {
         <Reveal delay={120}>
           <p className="eyebrow text-gold-deep">Our story</p>
           <h2 className="mt-5 font-display text-4xl font-medium leading-[1.06] text-forest md:text-6xl">
-            It began with a photo of a cup of tea.
+            {TEAM_COPY.storyTitle}
           </h2>
           <div className="mt-8 space-y-5 text-lg leading-relaxed text-muted-foreground">
-            <p>
-              Our founder, Ethel Andere, was working abroad when a call came to say her mother had
-              been taken to hospital. Her leave request was refused, and the earliest flight she
-              could afford was nine days away.
-            </p>
-            <p>
-              The next afternoon, a friend from church sat with her mother, brought her soup, and
-              sent a photo: her mother, sitting up, holding a cup of tea.
-            </p>
+            <p>{TEAM_COPY.story}</p>
           </div>
           <blockquote className="my-10 border-l-2 border-gold pl-6 font-display text-3xl italic leading-snug text-forest md:text-4xl">
-            “That day taught me what money alone cannot do. I started Roots &amp; Runs so that no
-            one has to wait nine days to feel close.”
+            {TEAM_COPY.promise}
           </blockquote>
           <Link
             to="/blog/$slug"
@@ -78,12 +69,12 @@ function About() {
               aria-hidden
               className="grid size-20 shrink-0 place-items-center bg-forest font-display text-4xl italic text-gold"
             >
-              E
+              R
             </span>
             <div>
-              <p className="font-display text-2xl text-forest">Ethel Andere</p>
+              <p className="font-display text-2xl text-forest">{TEAM_COPY.name}</p>
               <p className="text-muted-foreground">
-                Founder, Roots &amp; Runs. Based in Kenya. Write to her anytime at{" "}
+                {TEAM_COPY.description}{" "}
                 <a href={`mailto:${EMAIL}`} className="text-forest underline underline-offset-4">
                   {EMAIL}
                 </a>

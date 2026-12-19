@@ -4,7 +4,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { Reveal } from "@/components/site/Reveal";
 import { CtaBand } from "@/components/site/CtaBand";
 import { CATEGORIES } from "@/content/blog";
-import { EMAIL, photos } from "@/content/site";
+import { EMAIL, TEAM_COPY, photos } from "@/content/site";
 
 import { postsOptions } from "@/lib/content.functions";
 import { useSuspenseQuery } from "@tanstack/react-query";
@@ -83,17 +83,16 @@ function Blog() {
       <section className="bg-sand">
         <div className="mx-auto grid max-w-[90rem] gap-14 px-5 py-20 md:px-12 md:py-28 lg:grid-cols-2 lg:gap-24">
           <Reveal>
-            <p className="eyebrow text-gold-deep">Meet Ethel, our founder</p>
+            <p className="eyebrow text-gold-deep">{TEAM_COPY.heading}</p>
             <div className="mt-8 flex items-start gap-6">
               <span
                 aria-hidden
                 className="grid size-24 shrink-0 place-items-center bg-forest font-display text-5xl italic text-gold"
               >
-                E
+                R
               </span>
               <p className="text-lg leading-relaxed text-muted-foreground">
-                Ethel started Roots &amp; Runs to be a kind, dependable pair of hands for Kenyans
-                living abroad. Based in Kenya. Write to her anytime at{" "}
+                {TEAM_COPY.description}{" "}
                 <a href={`mailto:${EMAIL}`} className="text-forest underline underline-offset-4">
                   {EMAIL}
                 </a>

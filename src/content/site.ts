@@ -319,3 +319,13 @@ export const WHATSAPP_NUMBER = "+254 701 346 466";
 export function whatsappLink(service = "a service") {
   return `https://wa.me/254701346466?text=${encodeURIComponent(`Hello Roots & Runs, I would like to enquire about ${service}. Please help me arrange a personalised quotation.`)}`;
 }
+
+export const TEAM_COPY = {
+  name: "Roots & Runs",
+  heading: "The team behind Roots & Runs",
+  description: "A kind, dependable pair of hands for Kenyans living abroad. Get in touch at",
+  questions: "Questions? Write to",
+  storyTitle: "Care that brings home closer.",
+  story: "Roots & Runs exists for the moments when distance makes it hard to be there. A visit, a thoughtful message or a helping hand can bring comfort to the people you love.",
+  promise: "We do not replace family. We stand in for you, gently and faithfully.",
+};

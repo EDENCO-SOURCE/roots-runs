@@ -1,7 +1,7 @@
 import { createFileRoute, Link, notFound, type ErrorComponentProps } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { type Block } from "@/content/blog";
-import { DISCLAIMER, EMAIL } from "@/content/site";
+import { DISCLAIMER, EMAIL, TEAM_COPY } from "@/content/site";
 
 import { postsOptions } from "@/lib/content.functions";
 
@@ -134,7 +134,7 @@ function PostPage() {
             {post.title}
           </h1>
           <p className="mt-6 text-cream/75">
-            By Ethel Andere, Founder · {post.date} · {post.minutes} min read
+            {TEAM_COPY.name} · {post.date} · {post.minutes} min read
           </p>
         </div>
       </header>
@@ -165,9 +165,9 @@ function PostPage() {
         </div>
 
         <div className="!mt-12 border-t border-forest/20 pt-8 text-base">
-          <p className="font-display text-2xl text-forest">Written by Ethel Andere</p>
+          <p className="font-display text-2xl text-forest">{TEAM_COPY.name}</p>
           <p className="text-muted-foreground">
-            Founder, Roots &amp; Runs. Questions? Write to{" "}
+            {TEAM_COPY.questions}{" "}
             <a href={`mailto:${EMAIL}`} className="text-forest underline underline-offset-4">
               {EMAIL}
             </a>

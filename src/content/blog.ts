@@ -38,7 +38,7 @@ export const POSTS: Post[] = [
     category: "Behind the Scenes",
     title: "Why we started Roots & Runs",
     excerpt:
-      "A midnight phone call, a refused leave request, and the afternoon that changed everything.",
+      "Why thoughtful visits and practical support matter when you cannot be there.",
     minutes: 4,
     date: "22 November 2026",
     image: photos.tea.src,
@@ -50,14 +50,13 @@ export const POSTS: Post[] = [
       },
       {
         t: "p",
-        text: "Roots & Runs began with that feeling. My name is Ethel Andere, and this is how it started for me.",
+        text: "Roots & Runs began with a simple belief: distance should not mean facing difficult moments alone.",
       },
       {
         t: "story",
         paras: [
-          "A few years ago I was working abroad when a call came to say my mother had been taken to hospital. My leave request was refused, and the earliest flight I could afford was nine days away. I sent money that night, and it helped. But it did not stop me picturing her alone in a hospital bed.",
-          "The next afternoon, a friend from church sat with her, brought her soup, and sent me a photo. My mother, sitting up, holding a cup of tea. I cried at my desk. It was not the soup, or even the photo. It was knowing that someone had been there on my behalf.",
-          "That day taught me what money alone cannot do. I started Roots & Runs so that no one has to wait nine days to feel close.",
+          "When someone you love is unwell, sending money can help with practical needs. But knowing that someone is there to sit with them and listen offers a different kind of comfort.",
+          "A thoughtful visit, a warm meal or a simple update can help you feel connected to home. That is the care Roots & Runs is here to provide.",
         ],
       },
       {
@@ -68,7 +67,7 @@ export const POSTS: Post[] = [
         t: "p",
         text: "We are small on purpose, so every request gets real attention. Whether it is a hospital visit, a home check or a heartfelt gift, we treat your family the way we would want ours treated.",
       },
-      { t: "sign", lines: ["With warmth,", "Ethel"] },
+      { t: "sign", lines: ["With warmth,", "Roots & Runs"] },
     ],
     cta: {
       text: "If there is someone you wish you could look in on today, tell us. We would be honoured to help.",
