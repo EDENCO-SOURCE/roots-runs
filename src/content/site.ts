@@ -100,9 +100,10 @@ export const SERVICES: Service[] = [
     slug: "hospital-and-home-visits",
     title: "Hospital & Home Visits",
     summary:
-      "When someone you love is unwell and you are an ocean away, we sit with them and bring food, clothing, flowers or a card from you. Arranged with the necessary permission and in line with facility rules. Non-medical support only.",
+      "When you cannot be there, we visit your loved one in hospital or at home, bring essentials and keep you updated.",
     image: photos.hospital.src,
     imageAlt: photos.hospital.alt,
+    note: "Non-medical support only. Visits require permission and follow hospital or household rules.",
   },
   {
     slug: "family-check-ins",
