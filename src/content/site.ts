@@ -1,4 +1,3 @@
-
 import contactHeroAsset from "@/assets/personal-request-delivery.webp";
 import termsHeroAsset from "@/assets/termsHero.webp";
 import videoPosterAsset from "@/assets/videoPoster.webp";
@@ -64,7 +63,7 @@ export const HOME_HERO = {
   title: "When you can’t be there, we can.",
   tagline: "Your trusted hands back home.",
   highlights: ["All 47 counties", "Replies within 24 hours", "Personalised quotations"],
-  lede: "A personal concierge and family support service connecting Kenyans abroad with their loved ones, homes and responsibilities in Kenya. We provide trusted local assistance, thoughtful visits, errands, property checks and personalised support, helping you remain present in the lives and places that matter, wherever you are in the world.",
+  lede: "Someone kind to sit with your mother, visit your child at school or look in on the house, when you cannot be there yourself. Made for Kenyans living, working or studying abroad.",
   primaryLabel: "Request a Service",
   secondaryLabel: "Chat on WhatsApp",
 };
@@ -96,6 +95,7 @@ export type Service = {
   heading?: string;
   intro?: string[];
   lists?: { title: string; items: string[] }[];
+  faqs?: { question: string; answer: string }[];
   note?: string;
 };
 
@@ -115,9 +115,55 @@ export const SERVICES: Service[] = [
     tagline: "We visit, so you are always close.",
     title: "Family Check-Ins",
     summary:
-      "A one-off or regular visit to your parents, grandparents and relatives. We bring the groceries, stay for a proper chat, and tell you honestly how they are doing.",
+      "Thoughtful family check-in visits for parents, grandparents, relatives and loved ones across Kenya. Stay connected with the people who matter, wherever you are in the world.",
     image: photos.family.src,
     imageAlt: photos.family.alt,
+    heading: "Someone to Check on the People You Love.",
+    intro: [
+      "Being miles away from home shouldn't mean being out of touch with the people who matter most. At Roots & Runs, we provide thoughtful family check-in visits for parents, grandparents, relatives and loved ones across Kenya. Whether you need someone to visit your elderly mother, spend time with your father, or simply check how a family member is doing, we are here to help. Our team makes personal visits, offers companionship, delivers requested essentials and takes time to listen. We provide you with an honest update after each visit, helping you stay connected and reassured even when you cannot be physically present.",
+    ],
+    lists: [
+      {
+        title: "What's Included",
+        items: [
+          "Scheduled visits to parents, grandparents and relatives.",
+          "Friendly conversations and companionship.",
+          "Checking on general wellbeing and living conditions.",
+          "Grocery and essential-item deliveries.",
+          "Assistance with simple errands where agreed.",
+          "Updates through WhatsApp, photos and written reports.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Who can you visit on my behalf?",
+        answer:
+          "We can visit your parents, grandparents, siblings, relatives or other loved ones living in Kenya, subject to their consent and the agreed arrangements.",
+      },
+      {
+        question: "Can I arrange regular visits?",
+        answer:
+          "Yes. You can arrange weekly, fortnightly, monthly or occasional visits depending on your family's needs.",
+      },
+      {
+        question: "Will I receive feedback after the visit?",
+        answer:
+          "Yes. We provide updates through agreed communication channels, including WhatsApp messages, written summaries and photographs where appropriate and with consent.",
+      },
+      {
+        question: "Can you purchase groceries or household essentials during the visit?",
+        answer:
+          "Yes. We can shop for and deliver agreed items. The shopping budget and delivery arrangements are confirmed beforehand.",
+      },
+      {
+        question: "Do you provide nursing or medical care?",
+        answer:
+          "No. Our family check-ins are non-medical. We offer companionship and general wellbeing observations, not nursing, diagnosis or treatment.",
+      },
+    ],
+    note:
+      "Our family check-ins are non-medical and do not replace professional healthcare, nursing or emergency services. Visits and photographs are arranged with appropriate consent.",
   },
   {
     slug: "boarding-school-visits",
@@ -158,11 +204,13 @@ export const SERVICES: Service[] = [
         ],
       },
     ],
-    note: "Our school visits are a friendly, supportive presence. We do not provide academic, medical or counselling services, we do not replace a parent or guardian, and we always work within each school’s policies.",
+    note:
+      "Our school visits are a friendly, supportive presence. We do not provide academic, medical or counselling services, we do not replace a parent or guardian, and we always work within each school’s policies.",
   },
   {
     slug: "gifts-and-celebrations",
-    tagline: "We bring your love to their door. We celebrate on your behalf, and make it count.",
+    tagline:
+      "We bring your love to their door. We celebrate on your behalf, and make it count.",
     title: "Gifts and Celebrations",
     summary:
       "Flowers, a cake, a hamper or a note in your own words, chosen around your budget and delivered on the day that matters. For birthdays, anniversaries, graduations, weddings, baby showers, thanksgiving, or simply because you miss them.",
@@ -206,7 +254,8 @@ export const SERVICES: Service[] = [
         ],
       },
     ],
-    note: "Our checks are visual and practical. We do not provide legal, valuation or land-registry services, and we are glad to point you to the right professionals when you need them.",
+    note:
+      "Our checks are visual and practical. We do not provide legal, valuation or land-registry services, and we are glad to point you to the right professionals when you need them.",
   },
   {
     slug: "bereavement-and-after-burial-visits",
@@ -275,24 +324,31 @@ export const REASONS = [
 export const STEPS = [
   {
     title: "Tell us what you need.",
-    text: "Tell us who is on your mind, or what needs doing, and where and when. A single visit or a standing arrangement, both are welcome.",
+    text:
+      "Tell us who is on your mind, or what needs doing, and where and when. A single visit or a standing arrangement, both are welcome.",
   },
   {
     title: "We agree the plan.",
-    text: "We listen first. Then we confirm that we can arrange it safely, legally and professionally, and agree the details, budget and schedule with you. For school visits, we also confirm the school’s visiting rules.",
+    text:
+      "We listen first. Then we confirm that we can arrange it safely, legally and professionally, and agree the details, budget and schedule with you. For school visits, we also confirm the school’s visiting rules.",
   },
   {
     title: "We take care of it.",
-    text: "Someone from our team visits, delivers, shops, supervises or simply sits with your loved one, with kindness and respect for your family’s privacy.",
+    text:
+      "Someone from our team visits, delivers, shops, supervises or simply sits with your loved one, with kindness and respect for your family’s privacy.",
   },
   {
     title: "You hear back.",
-    text: "We tell you how it went, plainly and warmly, with photos or notes where appropriate. It is the next best thing to being in the room.",
+    text:
+      "We tell you how it went, plainly and warmly, with photos or notes where appropriate. It is the next best thing to being in the room.",
   },
 ];
 
 export const VALUES = [
-  { title: "Warmth", text: "We look after your family the way we would want ours looked after." },
+  {
+    title: "Warmth",
+    text: "We look after your family the way we would want ours looked after.",
+  },
   {
     title: "Trust and privacy",
     text: "We ask before we act, keep details confidential and vet every team member.",
@@ -328,15 +384,20 @@ export const VETTING = [
 export const WHATSAPP_NUMBER = "+254 701 346 466";
 
 export function whatsappLink(service = "a service") {
-  return `https://wa.me/254701346466?text=${encodeURIComponent(`Hello Roots & Runs, I would like to enquire about ${service}. Please help me arrange a personalised quotation.`)}`;
+  return `https://wa.me/254701346466?text=${encodeURIComponent(
+    `Hello Roots & Runs, I would like to enquire about ${service}. Please help me arrange a personalised quotation.`
+  )}`;
 }
 
 export const TEAM_COPY = {
   name: "Roots & Runs",
   heading: "The team behind Roots & Runs",
-  description: "A kind, dependable pair of hands for Kenyans living abroad. Get in touch at",
+  description:
+    "A kind, dependable pair of hands for Kenyans living abroad. Get in touch at",
   questions: "Questions? Write to",
   storyTitle: "Care that brings home closer.",
-  story: "Roots & Runs exists for the moments when distance makes it hard to be there. A visit, a thoughtful message or a helping hand can bring comfort to the people you love.",
-  promise: "We do not replace family. We stand in for you, gently and faithfully.",
+  story:
+    "Roots & Runs exists for the moments when distance makes it hard to be there. A visit, a thoughtful message or a helping hand can bring comfort to the people you love.",
+  promise:
+    "We do not replace family. We stand in for you, gently and faithfully.",
 };
