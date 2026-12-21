@@ -11,7 +11,7 @@ import { servicesOptions } from "@/lib/content.functions";
 const TITLE = `${SERVICES_LABEL} — Roots & Runs Diaspora Concierge`;
 
 const DESCRIPTION =
-  "Explore family check-ins, hospital and home visits, boarding school visits, gifts, errands, property checks and bereavement support across Kenya. Trusted help for Kenyans abroad.";
+  "Explore family check-ins, hospital and home visits, boarding school visits, gifts, small event planning, errands, property checks and bereavement support across Kenya. Trusted help for Kenyans abroad.";
 
 export const Route = createFileRoute("/services")({
   loader: ({ context }) =>
