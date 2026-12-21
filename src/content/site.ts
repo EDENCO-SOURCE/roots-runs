@@ -102,20 +102,66 @@ export type Service = {
 export const SERVICES: Service[] = [
   {
     slug: "hospital-and-home-visits",
-    tagline: "We sit beside them for you, with love.",
     title: "Hospital & Home Visits",
+    tagline: "A Caring Presence When You Cannot Be There.",
+    heading: "A Caring Presence When You Cannot Be There.",
     summary:
-      "When you cannot be there, we visit your loved one in hospital or at home, bring essentials and keep you updated.",
+      "Having a loved one in hospital or recovering at home while you are thousands of miles away can be difficult.",
     image: photos.hospital.src,
     imageAlt: photos.hospital.alt,
-    note: "Non-medical support only. Visits require permission and follow hospital or household rules.",
+    intro: [
+      "Having a loved one in hospital or recovering at home while you are thousands of miles away can be difficult. You want to be there, offer encouragement, bring the little things they need and make sure they do not feel forgotten. Roots & Runs provides hospital and home visitation services for Kenyans living abroad who want someone to show up for their loved ones. We can visit patients, deliver requested essentials, spend time with them and share updates on how the visit went. Whether your loved one is undergoing treatment, recovering from surgery or simply needs some company, we help you maintain that personal connection.",
+    ],
+    lists: [
+      {
+        title: "What's included",
+        items: [
+          "Hospital visits, subject to facility policies.",
+          "Home visits for loved ones recovering from illness or surgery.",
+          "Delivery of approved personal essentials.",
+          "Delivery of meals and refreshments where permitted.",
+          "Companionship and encouragement.",
+          "Assistance with agreed non-medical errands.",
+          "Updates and visit summaries for family members abroad.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can you visit someone in any hospital in Kenya?",
+        answer:
+          "We can arrange visits across Kenya, subject to hospital visitation policies, access requirements and scheduling.",
+      },
+      {
+        question: "Can you take food, clothes or personal items to the patient?",
+        answer:
+          "Yes. We can deliver requested items, provided they comply with the hospital's requirements.",
+      },
+      {
+        question: "Can you stay with the patient for several hours?",
+        answer:
+          "Extended visits may be arranged depending on availability, the hospital's rules and the agreed service package.",
+      },
+      {
+        question: "Will you communicate with the doctors on my behalf?",
+        answer:
+          "We can assist with agreed administrative communication where authorised, but we do not provide medical advice or make clinical decisions.",
+      },
+      {
+        question: "Can I arrange an urgent hospital visit?",
+        answer:
+          "Yes. Contact us through WhatsApp or our request form. We will assess availability, location and urgency before confirming.",
+      },
+    ],
+    note:
+      "Our support is non-medical and does not replace professional healthcare or emergency services.",
   },
   {
     slug: "family-check-ins",
     tagline: "We visit, so you are always close.",
     title: "Family Check-Ins",
     summary:
-      "Thoughtful family check-in visits for parents, grandparents, relatives and loved ones across Kenya. Stay connected with the people who matter, wherever you are in the world.",
+      "Being miles away from home shouldn't mean being out of touch with the people who matter most.",
     image: photos.family.src,
     imageAlt: photos.family.alt,
     heading: "Someone to Check on the People You Love.",
@@ -124,7 +170,7 @@ export const SERVICES: Service[] = [
     ],
     lists: [
       {
-        title: "What's Included",
+        title: "What's included",
         items: [
           "Scheduled visits to parents, grandparents and relatives.",
           "Friendly conversations and companionship.",
@@ -132,6 +178,7 @@ export const SERVICES: Service[] = [
           "Grocery and essential-item deliveries.",
           "Assistance with simple errands where agreed.",
           "Updates through WhatsApp, photos and written reports.",
+          "One-time or recurring visits.",
         ],
       },
     ],
@@ -209,22 +256,126 @@ export const SERVICES: Service[] = [
   },
   {
     slug: "gifts-and-celebrations",
-    tagline:
-      "We bring your love to their door. We celebrate on your behalf, and make it count.",
-    title: "Gifts and Celebrations",
+    tagline: "Make Every Special Moment Feel Close, Even From Miles Away.",
+    title: "Gifts & Celebrations",
     summary:
-      "Flowers, a cake, a hamper or a note in your own words, chosen around your budget and delivered on the day that matters. For birthdays, anniversaries, graduations, weddings, baby showers, thanksgiving, or simply because you miss them.",
+      "Distance should never stop you from making someone feel special.",
     image: photos.gifts.src,
     imageAlt: photos.gifts.alt,
+    heading: "Make Every Special Moment Feel Close, Even From Miles Away.",
+    intro: [
+      "Distance should never stop you from making someone feel special. Whether it is your mother's birthday, your parents' anniversary, a graduation, a wedding or simply a moment when you want someone back home to know you are thinking of them, Roots & Runs helps you celebrate from wherever you are in the world. We organise personalised gifts and deliveries, helping you turn your thoughtful intentions into meaningful experiences. From flowers and birthday cakes to carefully selected gift hampers, we help you make special occasions memorable. For fully hosted celebrations such as anniversaries, bridal showers and surprise parties, see Small Event Planning (Section 9).",
+    ],
+    lists: [
+      {
+        title: "What's included",
+        items: [
+          "Birthday cake and flower deliveries.",
+          "Personalised gift hampers.",
+          "Anniversary and Valentine's Day surprises.",
+          "Graduation and achievement celebrations.",
+          "Wedding and engagement gifts.",
+          "Baby shower and newborn gifts.",
+          "Customised gift packages.",
+          "Handwritten cards and personalised messages.",
+          "Scheduled deliveries for special occasions.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I order a gift while living abroad?",
+        answer:
+          "Absolutely. You can place your request online or through WhatsApp, and we coordinate the arrangements in Kenya.",
+      },
+      {
+        question: "Can I customise a gift hamper?",
+        answer:
+          "Yes. Tell us what you would like included, your preferred budget and the recipient's preferences.",
+      },
+      {
+        question: "Can you deliver on a specific date?",
+        answer:
+          "Yes. We accept scheduled delivery requests, subject to location, availability and advance arrangements.",
+      },
+      {
+        question: "Can you keep the gift a surprise?",
+        answer:
+          "Yes. We can coordinate discreet deliveries and surprise arrangements where appropriate.",
+      },
+      {
+        question: "Do you deliver outside Nairobi?",
+        answer:
+          "We serve Nairobi and major towns, with other counties available by arrangement, subject to delivery availability, logistics and the nature of the requested items.",
+      },
+      {
+        question: "Can I include a personal message?",
+        answer:
+          "Yes. You can provide a message that we will include in a handwritten card or another agreed format.",
+      },
+    ],
   },
   {
     slug: "errands-and-home-support",
-    tagline: "We run it for you, so you can rest.",
+    tagline: "Everyday Things, Taken Care of Back Home.",
     title: "Errands & Home Support",
     summary:
-      "The everyday things that are hard to sort out from abroad: groceries, pharmacy collections where permitted, document deliveries, home checks, and supervising technicians, from a solar installation to new curtains or a full home makeover.",
+      "Managing responsibilities back home while living abroad can be challenging.",
     image: photos.errands.src,
     imageAlt: photos.errands.alt,
+    heading: "Everyday Things, Taken Care of Back Home.",
+    intro: [
+      "Managing responsibilities back home while living abroad can be challenging. From shopping for household essentials to delivering important documents or arranging home improvements, some things simply require someone on the ground. Roots & Runs provides practical errand-running and household support services to help you manage everyday responsibilities in Kenya. Whether you need someone to purchase groceries, collect approved items, deliver documents, coordinate a repair or supervise a technician working at your home, we help make the process easier. You tell us what needs to be done, and we coordinate the arrangements on your behalf.",
+    ],
+    lists: [
+      {
+        title: "What's included",
+        items: [
+          "Grocery shopping and household shopping.",
+          "Collection and delivery of approved items.",
+          "Document collection and delivery.",
+          "Pharmacy collections where legally permitted, with a valid prescription and written authorisation.",
+          "Arranging household maintenance appointments.",
+          "Supervising technicians and service providers.",
+          "Coordinating cleaning and home organisation.",
+          "Shopping for furniture, appliances and household essentials.",
+          "Coordinating home improvement projects.",
+          "Preparing homes before the owner's arrival.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can you run errands anywhere in Kenya?",
+        answer:
+          "We serve Nairobi and major towns, with other counties available by arrangement, subject to the location, availability and feasibility of the requested assignment.",
+      },
+      {
+        question: "Can you purchase items using my money?",
+        answer:
+          "Yes. We agree on a shopping budget beforehand. You receive the relevant purchase details and receipts where available.",
+      },
+      {
+        question: "Can you supervise a fundi working at my house?",
+        answer:
+          "Yes. We can arrange visits to monitor agreed household repair or installation work and share progress updates.",
+      },
+      {
+        question: "Can you organise a complete home makeover?",
+        answer:
+          "We can help coordinate the process, source agreed items and supervise service providers. Larger projects require a separate scope and quotation.",
+      },
+      {
+        question: "Can you collect documents on my behalf?",
+        answer:
+          "Yes, where the issuing organisation permits an authorised representative to collect them. Appropriate authorisation and identification may be required.",
+      },
+      {
+        question: "Do you provide emergency errands?",
+        answer:
+          "Urgent requests can be assessed individually depending on the location, timing and availability of our team.",
+      },
+    ],
   },
   {
     slug: "property-checks",
@@ -360,15 +511,57 @@ export const SERVICES: Service[] = [
   },
   {
     slug: "personalised-requests",
-    tagline: "Tell us what matters, and we will do it for you.",
+    tagline: "If It Matters to You, Let's Find a Way to Help.",
     title: "Personalised Requests",
     summary:
-      "Not every need fits a category, and that is perfectly fine. Tell us what would help and we will confirm whether we can arrange it safely, legally and professionally.",
+      "Not every need fits neatly into a service category.",
     image: photos.personal.src,
     imageAlt: photos.personal.alt,
-    heading: "Something else in mind?",
+    heading: "If It Matters to You, Let's Find a Way to Help.",
     intro: [
-      "Whether you need us once or on an ongoing basis, we take time to understand your request and agree on support that suits your family.",
+      "Not every need fits neatly into a service category. Sometimes you need something specific done back home, and you simply need a reliable person to coordinate it. Roots & Runs welcomes personalised requests from Kenyans living abroad. Whether it involves coordinating a special family arrangement, organising a surprise, making a local follow-up or handling an unusual task, we are happy to explore how we can help. Tell us what you have in mind, where the service is needed and when you would like it done. We will review your request, establish what is required and provide a personalised plan and quotation.",
+    ],
+    lists: [
+      {
+        title: "What's included",
+        items: [
+          "Arranging a surprise family gathering (for fully hosted small events, see Section 9).",
+          "Coordinating special family occasions.",
+          "Organising home preparation before your arrival.",
+          "Delivering special messages and packages.",
+          "Coordinating approved local appointments.",
+          "Making specific family follow-ups.",
+          "Assisting with unique household arrangements.",
+          "Coordinating multiple errands in one assignment.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What if my request is not listed on your website?",
+        answer:
+          "You can still contact us. We assess personalised requests individually.",
+      },
+      {
+        question: "Can I request several services at once?",
+        answer:
+          "Yes. We can combine different assignments into one coordinated service plan.",
+      },
+      {
+        question: "Do you accept requests from outside Kenya?",
+        answer:
+          "Yes. Our services are designed for Kenyans living, working or studying abroad who need assistance back home.",
+      },
+      {
+        question: "Are there services you cannot provide?",
+        answer:
+          "Yes. We do not undertake illegal, unsafe, unethical or unauthorised activities. We will explain if a request falls outside our scope.",
+      },
+      {
+        question: "How do I get a quotation for a personalised request?",
+        answer:
+          "Submit your request through our website or contact us on WhatsApp. We will discuss the details and prepare a quotation.",
+      },
     ],
   },
 ];
