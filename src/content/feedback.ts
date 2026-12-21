@@ -109,6 +109,38 @@ export const INFO_PAGES = {
         title: "How quickly will you respond to my enquiry?",
         text: "We aim to respond to enquiries within one to two business days through email or WhatsApp.",
       },
+      {
+        title: "Small Event Planning",
+        text: "Celebrate Together, Even When You Are Far Away.",
+      },
+      {
+        title: "What types of small events can you organise?",
+        text: "We organise anniversaries, bridal showers, surprise birthdays and similar small family celebrations. If your occasion is not listed, send us the details and we will assess it as a personalised request.",
+      },
+      {
+        title: "How many guests can you cater for?",
+        text: "Our events are designed for small gatherings. The maximum number depends on the venue, budget and type of event, and we confirm this during planning.",
+      },
+      {
+        title: "Can you keep the event a surprise?",
+        text: "Yes. We work discreetly through a trusted contact you nominate, and we agree beforehand on what guests and vendors may be told so the surprise is protected.",
+      },
+      {
+        title: "Do I need to be in Kenya for the event?",
+        text: "No. You can plan everything remotely. We can arrange a live video call, recorded messages or a video of the event so you can take part from abroad.",
+      },
+      {
+        title: "Who pays the vendors?",
+        text: "The quotation sets out all costs, including vendors. Payment terms and any deposit are agreed before we confirm bookings, and we provide receipts where available.",
+      },
+      {
+        title: "How far in advance should I book?",
+        text: "We recommend at least two to three weeks for small events and longer for peak periods such as December, Valentine's Day and wedding season. Shorter timelines are assessed individually.",
+      },
+      {
+        title: "Do you provide alcohol, entertainment or large-scale events?",
+        text: "Our focus is small, private celebrations. Items such as entertainers or alcohol may be arranged through licensed vendors where lawful, and weddings or large events fall outside this service.",
+      },
 
       // Hospital & Home Visits — wording taken from the approved service content document.
       {
