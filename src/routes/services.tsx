@@ -61,6 +61,7 @@ function Services() {
               <img src={s.image} alt={s.imageAlt} width={1536} height={1024} loading="lazy" decoding="async" className="aspect-[3/2] w-full object-cover" />
             </Link>
             <h2 className="font-display text-3xl text-forest">{s.title}</h2>
+            {s.tagline ? <p className="mt-3 font-medium italic text-forest">{s.tagline}</p> : null}
             <p className="mt-4 leading-relaxed text-muted-foreground">{s.summary}</p>
             <Link to="/services/$slug" params={{slug:s.slug}} className="btn btn-line-dark mt-6">Explore service <ArrowRight/></Link>
           </article>)}
