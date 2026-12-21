@@ -1,20 +1,30 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { useSuspenseQuery } from "@tanstack/react-query";
 import { ArrowRight } from "lucide-react";
+
 import { PageHero } from "@/components/site/PageHero";
 import { Reveal } from "@/components/site/Reveal";
 import { CtaBand } from "@/components/site/CtaBand";
 import { STEPS, photos, SERVICES_LABEL } from "@/content/site";
 import { servicesOptions } from "@/lib/content.functions";
-import { useSuspenseQuery } from "@tanstack/react-query";
 
 const TITLE = `${SERVICES_LABEL} — Roots & Runs Diaspora Concierge`;
+
 const DESCRIPTION =
-  "Hospital and home visits, family check-ins, boarding school visits, gifts, errands, property checks, bereavement visits and special occasions across Kenya.";
+  "Explore family check-ins, hospital and home visits, boarding school visits, gifts, errands, property checks and bereavement support across Kenya. Trusted help for Kenyans abroad.";
 
 export const Route = createFileRoute("/services")({
-  loader: ({context}) => { return context.queryClient.ensureQueryData(servicesOptions()).then(() => undefined); },
-  errorComponent: () => <p className="px-5 py-40">Services could not be loaded. Please refresh to retry.</p>,
+  loader: ({ context }) =>
+    context.queryClient.ensureQueryData(servicesOptions()).then(() => undefined),
+
+  errorComponent: () => (
+    <p className="px-5 py-40">
+      Services could not be loaded. Please refresh to retry.
+    </p>
+  ),
+
   notFoundComponent: () => <p>Page not found.</p>,
+
   head: () => ({
     meta: [
       { title: TITLE },
@@ -25,11 +35,13 @@ export const Route = createFileRoute("/services")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
+
   component: Services,
 });
 
 function Services() {
-  const {data:services}=useSuspenseQuery(servicesOptions());
+  const { data: services } = useSuspenseQuery(servicesOptions());
+
   return (
     <>
       <PageHero
@@ -40,50 +52,102 @@ function Services() {
         imageAlt={photos.servicesHero.alt}
       >
         <ul className="mt-12 flex flex-wrap gap-2">
-          {services.map((s) => (
-            <li key={s.slug}>
+          {services.map((service) => (
+            <li key={service.slug}>
               <Link
                 to="/services/$slug"
-                params={{slug:s.slug}}
+                params={{ slug: service.slug }}
                 className="block border border-forest/30 px-4 py-2 text-sm text-forest transition-colors hover:border-gold-deep hover:text-gold-deep"
               >
-                {s.title}
+                {service.title}
               </Link>
             </li>
           ))}
         </ul>
       </PageHero>
 
+      {/* Service cards */}
       <section className="mx-auto max-w-[90rem] px-5 py-20 md:px-12">
         <div className="grid gap-10 md:grid-cols-2">
-          {services.map(s => <article key={s.slug} className="border-b border-forest/20 pb-8">
-            <Link to="/services/$slug" params={{slug:s.slug}} className="mb-6 block">
-              <img src={s.image} alt={s.imageAlt} width={1536} height={1024} loading="lazy" decoding="async" className="aspect-[3/2] w-full object-cover" />
-            </Link>
-            <h2 className="font-display text-3xl text-forest">{s.title}</h2>
-            {s.tagline ? <p className="mt-3 font-medium italic text-forest">{s.tagline}</p> : null}
-            <p className="mt-4 leading-relaxed text-muted-foreground">{s.summary}</p>
-            <Link to="/services/$slug" params={{slug:s.slug}} className="btn btn-line-dark mt-6">Explore service <ArrowRight/></Link>
-          </article>)}
+          {services.map((service) => (
+            <article
+              key={service.slug}
+              className="border-b border-forest/20 pb-8"
+            >
+              <Link
+                to="/services/$slug"
+                params={{ slug: service.slug }}
+                className="mb-6 block"
+                aria-label={`Explore ${service.title}`}
+              >
+                <img
+                  src={service.image}
+                  alt={service.imageAlt}
+                  width={1536}
+                  height={1024}
+                  loading="lazy"
+                  decoding="async"
+                  className="aspect-[3/2] w-full object-cover"
+                />
+              </Link>
+
+              <h2 className="font-display text-3xl text-forest">
+                {service.title}
+              </h2>
+
+              {service.tagline ? (
+                <p className="mt-3 font-medium italic text-forest">
+                  {service.tagline}
+                </p>
+              ) : null}
+
+              <p className="mt-4 leading-relaxed text-muted-foreground">
+                {service.summary}
+              </p>
+
+              <Link
+                to="/services/$slug"
+                params={{ slug: service.slug }}
+                className="btn btn-line-dark mt-6"
+              >
+                Explore service <ArrowRight aria-hidden="true" />
+              </Link>
+            </article>
+          ))}
         </div>
       </section>
 
+      {/* How it works */}
       <section className="bg-sand text-forest">
         <div className="mx-auto max-w-[90rem] px-5 py-24 md:px-12 md:py-32">
           <Reveal>
             <p className="eyebrow text-gold-deep">How it works</p>
+
             <h2 className="mt-5 max-w-4xl font-display text-5xl font-medium leading-[1.04] md:text-7xl">
               Four simple steps, from wherever you are.
             </h2>
           </Reveal>
+
           <ol className="mt-16 grid gap-x-10 gap-y-14 md:grid-cols-2 lg:grid-cols-4">
-            {STEPS.map((st, i) => (
-              <li key={st.title}>
-                <Reveal delay={i * 140}>
-                  <span className="block font-display text-8xl leading-none text-gold-deep">{i + 1}</span>
-                  <span aria-hidden className="mt-5 block h-px w-full bg-forest/25" />
-                  <h3 className="mt-6 font-display text-3xl font-medium">{st.title}</h3>
-                  <p className="mt-3 leading-relaxed text-forest/80">{st.text}</p>
+            {STEPS.map((step, index) => (
+              <li key={step.title}>
+                <Reveal delay={index * 140}>
+                  <span className="block font-display text-8xl leading-none text-gold-deep">
+                    {index + 1}
+                  </span>
+
+                  <span
+                    aria-hidden="true"
+                    className="mt-5 block h-px w-full bg-forest/25"
+                  />
+
+                  <h3 className="mt-6 font-display text-3xl font-medium">
+                    {step.title}
+                  </h3>
+
+                  <p className="mt-3 leading-relaxed text-forest/80">
+                    {step.text}
+                  </p>
                 </Reveal>
               </li>
             ))}
