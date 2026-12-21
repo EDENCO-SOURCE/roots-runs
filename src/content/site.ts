@@ -1,4 +1,4 @@
-import contactHeroAsset from "@/assets/contactHero.webp";
+import contactHeroAsset from "@/assets/personal-request-delivery.webp";
 import termsHeroAsset from "@/assets/termsHero.webp";
 import videoPosterAsset from "@/assets/videoPoster.webp";
 import familyVideo from "@/assets/family-visit.mp4";
@@ -18,16 +18,16 @@ import schoolAsset from "@/assets/school.webp";
 import giftsAsset from "@/assets/gifts.webp";
 import errandsAsset from "@/assets/errands.webp";
 import propertyAsset from "@/assets/property.webp";
-import bereavementAsset from "@/assets/bereavement.webp";
+import bereavementAsset from "@/assets/bereavement-family-support.webp";
 import occasionsAsset from "@/assets/occasions.webp";
-import personalAsset from "@/assets/personal.webp";
+import personalAsset from "@/assets/personal-request-delivery.webp";
 import storyPostAsset from "@/assets/storyPost.webp";
 import privacyPostAsset from "@/assets/privacyPost.webp";
 import lossPostAsset from "@/assets/lossPost.webp";
 import homelandAsset from "@/assets/homeland.webp";
 
 export const photos = {
-  contactHero: { src: contactHeroAsset, alt: "A volunteer holding a baby at the Lagos Food Bank" },
+  contactHero: { src: contactHeroAsset, alt: "A visitor delivering groceries to a smiling older woman at home" },
   termsHero: { src: termsHeroAsset, alt: "A woman holding bags of food outdoors" },
   videoPoster: { src: videoPosterAsset, alt: "A smiling multigenerational family posing together" },
   familyVisit: { src: visitFamiliesPhoto, alt: "Three generations of African women together" },
@@ -47,9 +47,9 @@ export const photos = {
   gifts: { src: giftsAsset, alt: "A woman receiving a gift box with flowers at her front door" },
   errands: { src: errandsAsset, alt: "A team member unpacking a basket of fresh groceries in a kitchen" },
   property: { src: propertyAsset, alt: "A team member photographing a house from the gate" },
-  bereavement: { src: bereavementAsset, alt: "A woman laying white lilies at a graveside" },
+  bereavement: { src: bereavementAsset, alt: "A visitor comforting an older woman beside a grave with white flowers" },
   occasions: { src: occasionsAsset, alt: "A family gathered outdoors for a celebration" },
-  personal: { src: personalAsset, alt: "A team member preparing a bedroom with flowers, fruit and a welcome note" },
+  personal: { src: personalAsset, alt: "A visitor delivering a basket of groceries to an older woman at her door" },
   storyPost: { src: storyPostAsset, alt: "A smiling family sharing a joyful moment in traditional attire" },
   privacyPost: { src: privacyPostAsset, alt: "Family hands held together in a black and white photograph" },
   homeland: { src: homelandAsset, alt: "Rolling green tea fields and trees in Kericho, Kenya" },
@@ -91,6 +91,7 @@ export type Service = {
   summary: string;
   image: string;
   imageAlt: string;
+  tagline?: string;
   heading?: string;
   intro?: string[];
   lists?: { title: string; items: string[] }[];
@@ -100,6 +101,7 @@ export type Service = {
 export const SERVICES: Service[] = [
   {
     slug: "hospital-and-home-visits",
+    tagline: "We sit beside them for you, with love.",
     title: "Hospital & Home Visits",
     summary:
       "When you cannot be there, we visit your loved one in hospital or at home, bring essentials and keep you updated.",
@@ -109,6 +111,7 @@ export const SERVICES: Service[] = [
   },
   {
     slug: "family-check-ins",
+    tagline: "We visit, so you are always close.",
     title: "Family Check-Ins",
     summary:
       "A one-off or regular visit to your parents, grandparents and relatives. We bring the groceries, stay for a proper chat, and tell you honestly how they are doing.",
@@ -117,6 +120,7 @@ export const SERVICES: Service[] = [
   },
   {
     slug: "boarding-school-visits",
+    tagline: "We show up for your child, in your place.",
     title: "Boarding School Visits",
     summary:
       "A familiar, friendly face on visiting day. We visit your child on your behalf, bring favourite treats and essentials, and send you a loving update, so your child feels remembered and you feel close. Arranged with your consent and in line with school rules.",
@@ -157,6 +161,7 @@ export const SERVICES: Service[] = [
   },
   {
     slug: "gifts-and-celebrations",
+    tagline: "We bring your love to their door. We celebrate on your behalf, and make it count.",
     title: "Gifts and Celebrations",
     summary:
       "Flowers, a cake, a hamper or a note in your own words, chosen around your budget and delivered on the day that matters. For birthdays, anniversaries, graduations, weddings, baby showers, thanksgiving, or simply because you miss them.",
@@ -165,6 +170,7 @@ export const SERVICES: Service[] = [
   },
   {
     slug: "errands-and-home-support",
+    tagline: "We run it for you, so you can rest.",
     title: "Errands & Home Support",
     summary:
       "The everyday things that are hard to sort out from abroad: groceries, pharmacy collections where permitted, document deliveries, home checks, and supervising technicians, from a solar installation to new curtains or a full home makeover.",
@@ -173,6 +179,7 @@ export const SERVICES: Service[] = [
   },
   {
     slug: "property-checks",
+    tagline: "We keep watch over your property, on your behalf.",
     title: "Property Checks",
     summary:
       "You worked hard for it. We look in on your home, rental, land or project, regularly or just once, and send photos and video so you can see for yourself how things stand.",
@@ -202,6 +209,7 @@ export const SERVICES: Service[] = [
   },
   {
     slug: "bereavement-and-after-burial-visits",
+    tagline: "We stand with your family, in your place.",
     title: "Bereavement & After-Burial Visits",
     summary:
       "When you could not travel for the funeral, we visit the family and the graveside for you, and afterwards tell you about it as someone who was there.",
@@ -230,6 +238,7 @@ export const SERVICES: Service[] = [
   },
   {
     slug: "personalised-requests",
+    tagline: "Tell us what matters, and we will do it for you.",
     title: "Personalised Requests",
     summary:
       "Not every need fits a category, and that is perfectly fine. Tell us what would help and we will confirm whether we can arrange it safely, legally and professionally.",

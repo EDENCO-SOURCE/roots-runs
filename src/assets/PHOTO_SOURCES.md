@@ -1,6 +1,6 @@
 # Photograph sources
 
-Photographs added in December 2026 are downloaded from Pexels, not AI-generated. Each source below identifies the original photographer and photographic metadata. New WebP photographs are served using asset pointers. Existing video provenance is not documented; its source has not been independently verified.
+Photographs added in December 2026 are downloaded from Pexels, not AI-generated. Each source below identifies the original photographer and photographic metadata. Photographs are stored as local project files for deployment on Vercel. Existing video provenance is not documented; its source has not been independently verified.
 
 - `hero-visit.webp`: https://www.pexels.com/photo/generational-portrait-of-african-women-36409051/
 - `hands-tea.webp`: https://www.pexels.com/photo/230477/
@@ -40,3 +40,9 @@ Photographs added in December 2026 are downloaded from Pexels, not AI-generated.
 ## Owner-supplied photographs (December 2026)
 
 Supplied by the owner as stock images: `hospital.webp`, `family.webp`, `gifts.webp`, `school.webp`, `property.webp`, `errands.webp`, `bereavement.webp`, `personal.webp`, `homeCare.webp`. All photographs are now plain files in `src/assets/` (no hosted asset pointers), so the site can be deployed on Vercel.
+
+## Owner replacements (21 December 2026)
+
+- `bereavement-family-support.webp`: supplied in `Screenshot_20261221-101452.jpg`, cropped to remove chat interface and caption.
+- `personal-request-delivery.webp`: supplied in `Screenshot_20261221-101505.jpg`, cropped to remove chat interface and caption; used for Personalised Requests and Contact.
+- Original photographer and reuse licence for these owner-supplied images have not been independently verified.

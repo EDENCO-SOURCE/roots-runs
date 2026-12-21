@@ -2,7 +2,7 @@ import { cn } from "@/lib/utils";
 
 export function Wordmark({ className }: { className?: string }) {
   return (
-    <span className={cn("inline-flex flex-col leading-none", className)}>
+    <span className={cn("inline-flex flex-col items-center text-center leading-none", className)}>
       <span className="font-brand text-[1.45rem] font-medium tracking-[0.14em] sm:text-[1.65rem]">
         ROOTS <span className="italic text-gold">&amp;</span> RUNS
       </span>

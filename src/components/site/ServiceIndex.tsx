@@ -12,6 +12,7 @@ export function ServiceIndex() {
             <h3 className="mt-6 font-display text-3xl font-medium leading-tight text-forest">
               {service.title}
             </h3>
+            {service.tagline ? <p className="mt-3 font-medium italic text-forest">{service.tagline}</p> : null}
             <p className="mt-3 leading-relaxed text-muted-foreground">{service.summary}</p>
             <span className="mt-5 inline-flex items-center gap-2 text-xs font-medium uppercase tracking-[0.2em] text-forest">
               Explore service <ArrowUpRight className="size-3.5" />
