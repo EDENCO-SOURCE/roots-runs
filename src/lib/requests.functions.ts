@@ -37,8 +37,8 @@ export const submitRequest = createServerFn({ method: "POST" })
 
     // Send the notification email.
     try {
-      const apiKey = process.env.RESEND_API_KEY;
-      const fromEmail = process.env.RESEND_FROM_EMAIL;
+      const apiKey = process.env['RESEND_API_KEY'];
+      const fromEmail = process.env['RESEND_FROM_EMAIL'];
 
       if (!apiKey || !fromEmail) {
         throw new Error("Email environment variables are missing.");
