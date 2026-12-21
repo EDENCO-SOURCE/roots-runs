@@ -1,3 +1,4 @@
+
 import contactHeroAsset from "@/assets/personal-request-delivery.webp";
 import termsHeroAsset from "@/assets/termsHero.webp";
 import videoPosterAsset from "@/assets/videoPoster.webp";
@@ -63,7 +64,7 @@ export const HOME_HERO = {
   title: "When you can’t be there, we can.",
   tagline: "Your trusted hands back home.",
   highlights: ["All 47 counties", "Replies within 24 hours", "Personalised quotations"],
-  lede: "Someone kind to sit with your mother, visit your child at school or look in on the house, when you cannot be there yourself. Made for Kenyans living, working or studying abroad.",
+  lede: "A personal concierge and family support service connecting Kenyans abroad with their loved ones, homes and responsibilities in Kenya. We provide trusted local assistance, thoughtful visits, errands, property checks and personalised support, helping you remain present in the lives and places that matter, wherever you are in the world.",
   primaryLabel: "Request a Service",
   secondaryLabel: "Chat on WhatsApp",
 };
@@ -325,6 +326,7 @@ export const VETTING = [
 ];
 
 export const WHATSAPP_NUMBER = "+254 701 346 466";
+
 export function whatsappLink(service = "a service") {
   return `https://wa.me/254701346466?text=${encodeURIComponent(`Hello Roots & Runs, I would like to enquire about ${service}. Please help me arrange a personalised quotation.`)}`;
 }
