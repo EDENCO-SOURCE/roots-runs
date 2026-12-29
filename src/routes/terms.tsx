@@ -1,6 +1,7 @@
+
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { LegalPage } from "@/components/site/LegalPage";
-import { EMAIL, photos } from "@/content/site";
+import { EMAIL } from "@/content/site";
 
 const TITLE = "Terms of service — Roots & Runs Diaspora Concierge";
 const DESCRIPTION =
@@ -26,8 +27,8 @@ function Terms() {
       eyebrow="Terms"
       title="Terms of service"
       updated="15 December 2026"
-      image={photos.termsHero.src}
-      imageAlt={photos.termsHero.alt}
+      image="/images/terms-visit.jpg"
+      imageAlt="An African woman making a caring home visit to an elderly family member"
     >
       <p>
         These terms explain, in plain words, how Roots &amp; Runs Diaspora Concierge works with
