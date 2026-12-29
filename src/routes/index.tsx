@@ -1,10 +1,18 @@
+
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { SiteHero } from "@/components/site/SiteHero";
 import { Reveal } from "@/components/site/Reveal";
 import { ServiceIndex } from "@/components/site/ServiceIndex";
 import { CtaBand } from "@/components/site/CtaBand";
-import { NEEDS, REASONS, STEPS, photos, SERVICES_LABEL, SERVICES_LINK_LABEL } from "@/content/site";
+import {
+  NEEDS,
+  REASONS,
+  STEPS,
+  photos,
+  SERVICES_LABEL,
+  SERVICES_LINK_LABEL,
+} from "@/content/site";
 import { POSTS } from "@/content/blog";
 
 const TITLE = "Roots & Runs Diaspora Concierge — Your trusted hands back home";
@@ -54,6 +62,7 @@ function Index() {
               Our story <ArrowRight />
             </Link>
           </Reveal>
+
           <Reveal delay={150} className="relative">
             <div className="aspect-[4/5] overflow-hidden">
               <img
@@ -129,6 +138,7 @@ function Index() {
               </p>
             </div>
           </Reveal>
+
           <Reveal delay={150}>
             <figure className="mb-6 aspect-[16/10] overflow-hidden border border-forest/10">
               <img
@@ -140,14 +150,19 @@ function Index() {
                 className="size-full object-cover"
               />
             </figure>
-            <h3 className="font-display text-3xl italic text-gold-deep">Whatever is keeping you away</h3>
+            <h3 className="font-display text-3xl italic text-gold-deep">
+              Whatever is keeping you away
+            </h3>
             <ul className="mt-4">
               {REASONS.map((r) => (
                 <li
                   key={r}
                   className="grid grid-cols-[auto_minmax(0,1fr)] items-baseline gap-5 border-t border-forest/20 py-4 text-lg last:border-b"
                 >
-                  <span aria-hidden className="block h-px w-6 translate-y-[-0.3em] bg-gold" />
+                  <span
+                    aria-hidden
+                    className="block h-px w-6 translate-y-[-0.3em] bg-gold"
+                  />
                   {r}
                 </li>
               ))}
@@ -164,6 +179,7 @@ function Index() {
             Four simple steps, from wherever you are.
           </h2>
         </Reveal>
+
         <ol className="mt-10 grid gap-x-8 gap-y-10 md:grid-cols-2 lg:grid-cols-4">
           {STEPS.map((s, i) => (
             <li key={s.title}>
@@ -171,9 +187,16 @@ function Index() {
                 <span className="block font-display text-8xl leading-none text-gold transition-colors duration-500 group-hover:text-forest">
                   {i + 1}
                 </span>
-                <span aria-hidden className="mt-4 block h-px w-full bg-forest/25" />
-                <h3 className="mt-4 font-display text-3xl font-medium text-forest">{s.title}</h3>
-                <p className="mt-3 leading-relaxed text-muted-foreground">{s.text}</p>
+                <span
+                  aria-hidden
+                  className="mt-4 block h-px w-full bg-forest/25"
+                />
+                <h3 className="mt-4 font-display text-3xl font-medium text-forest">
+                  {s.title}
+                </h3>
+                <p className="mt-3 leading-relaxed text-muted-foreground">
+                  {s.text}
+                </p>
               </Reveal>
             </li>
           ))}
@@ -185,14 +208,15 @@ function Index() {
         <div className="mx-auto grid max-w-[90rem] items-center gap-10 px-5 py-16 md:px-12 md:py-20 lg:grid-cols-2 lg:gap-16">
           <Reveal className="aspect-[3/2] overflow-hidden">
             <img
-              src={photos.flowersNote.src}
-              alt={photos.flowersNote.alt}
+              src="/images/home-bereavement.jpg"
+              alt="An African woman offering compassionate support during a home visit to an elderly family member"
               loading="lazy"
               width={1200}
-              height={1600}
+              height={800}
               className="size-full object-cover transition-transform duration-[2000ms] hover:scale-105"
             />
           </Reveal>
+
           <Reveal delay={150}>
             <p className="eyebrow text-gold-deep">In loss, too</p>
             <h2 className="mt-5 font-display text-4xl font-medium leading-[1.06] text-forest md:text-6xl">
@@ -224,14 +248,21 @@ function Index() {
         <Reveal>
           <p className="eyebrow text-gold-deep">What our name means</p>
         </Reveal>
+
         <div className="mt-8 grid border-y border-forest/20 md:grid-cols-2">
           <Reveal className="py-8 md:border-r md:border-forest/20 md:py-12 md:pr-10">
-            <h2 className="font-display text-7xl font-medium text-forest md:text-9xl">Roots</h2>
+            <h2 className="font-display text-7xl font-medium text-forest md:text-9xl">
+              Roots
+            </h2>
             <p className="mt-4 text-xl text-muted-foreground">
               is home, family, culture and belonging.
             </p>
           </Reveal>
-          <Reveal delay={150} className="border-t border-forest/20 py-8 md:border-t-0 md:py-12 md:pl-10">
+
+          <Reveal
+            delay={150}
+            className="border-t border-forest/20 py-8 md:border-t-0 md:py-12 md:pl-10"
+          >
             <h2 className="font-display text-7xl font-medium italic text-gold-deep md:text-9xl">
               Runs
             </h2>
@@ -240,6 +271,7 @@ function Index() {
             </p>
           </Reveal>
         </div>
+
         <Reveal className="mt-8 grid gap-8 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16">
           <p className="font-display text-3xl leading-snug text-forest">
             Together, they connect your life abroad with the people you care about in Kenya.
@@ -271,20 +303,27 @@ function Index() {
               Read the blog <ArrowRight />
             </Link>
           </Reveal>
+
           <div className="mt-10 grid gap-8 md:grid-cols-3">
             {POSTS.map((p, i) => (
               <Reveal key={p.slug} delay={i * 120}>
-                <Link to="/blog/$slug" params={{ slug: p.slug }} className="group block">
-
+                <Link
+                  to="/blog/$slug"
+                  params={{ slug: p.slug }}
+                  className="group block"
+                >
                   <p className="eyebrow mt-6 text-gold-deep">
                     {p.category} · {p.minutes} min
                   </p>
                   <h3 className="mt-3 font-display text-3xl font-medium leading-tight text-forest">
                     {p.title}
                   </h3>
-                  <p className="mt-3 leading-relaxed text-muted-foreground">{p.excerpt}</p>
+                  <p className="mt-3 leading-relaxed text-muted-foreground">
+                    {p.excerpt}
+                  </p>
                   <span className="mt-5 inline-flex items-center gap-2 text-xs font-medium uppercase tracking-[0.2em] text-forest">
-                    Read <ArrowUpRight className="size-3.5 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
+                    Read{" "}
+                    <ArrowUpRight className="size-3.5 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
                   </span>
                 </Link>
               </Reveal>
