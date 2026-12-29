@@ -277,79 +277,81 @@ export function RequestForm({
       </div>
 
       <div className="grid gap-8 md:grid-cols-2">
-        {FORM_FIELDS.filter((f) => f.step === step).map((f) => (
-          <label key={f.key} className="block">
-            <span className="eyebrow text-forest">
-              {f.label}
-            </span>
+        {FORM_FIELDS
+          .filter((f) => f.step === step && f.key !== "timing")
+          .map((f) => (
+            <label key={f.key} className="block">
+              <span className="eyebrow text-forest">
+                {f.label}
+              </span>
 
-            {f.key === "service" ? (
-              <select
-                className="field"
-                value={v.service}
-                onChange={(e) => set("service", e.target.value)}
-                aria-invalid={!!errors[f.key]}
-              >
-                <option value="">Please choose</option>
+              {f.key === "service" ? (
+                <select
+                  className="field"
+                  value={v.service}
+                  onChange={(e) => set("service", e.target.value)}
+                  aria-invalid={!!errors[f.key]}
+                >
+                  <option value="">Please choose</option>
 
-                {selectedService &&
-                  !SERVICES.some((s) => s.title === selectedService) && (
-                    <option>{selectedService}</option>
-                  )}
+                  {selectedService &&
+                    !SERVICES.some((s) => s.title === selectedService) && (
+                      <option>{selectedService}</option>
+                    )}
 
-                {SERVICES.map((s) => (
-                  <option key={s.slug}>{s.title}</option>
-                ))}
-              </select>
-            ) : f.key === "details" ? (
-              <textarea
-                className="field min-h-28"
-                value={v.details}
-                onChange={(e) => set("details", e.target.value)}
-              />
-            ) : (
-              <input
-                className="field"
-                type={
-                  f.key === "email"
-                    ? "email"
-                    : f.key === "whatsapp"
-                      ? "tel"
-                      : "text"
-                }
-                autoComplete={
-                  f.key === "email"
-                    ? "email"
-                    : f.key === "fullName"
-                      ? "name"
+                  {SERVICES.map((s) => (
+                    <option key={s.slug}>{s.title}</option>
+                  ))}
+                </select>
+              ) : f.key === "details" ? (
+                <textarea
+                  className="field min-h-28"
+                  value={v.details}
+                  onChange={(e) => set("details", e.target.value)}
+                />
+              ) : (
+                <input
+                  className="field"
+                  type={
+                    f.key === "email"
+                      ? "email"
                       : f.key === "whatsapp"
                         ? "tel"
-                        : f.key === "country"
-                          ? "country-name"
-                          : "off"
-                }
-                value={v[f.key as keyof Fields] as string}
-                onChange={(e) =>
-                  set(f.key as keyof Fields, e.target.value as never)
-                }
-                aria-invalid={!!errors[f.key]}
-                aria-describedby={
-                  errors[f.key] ? `${f.key}-error` : undefined
-                }
-              />
-            )}
+                        : "text"
+                  }
+                  autoComplete={
+                    f.key === "email"
+                      ? "email"
+                      : f.key === "fullName"
+                        ? "name"
+                        : f.key === "whatsapp"
+                          ? "tel"
+                          : f.key === "country"
+                            ? "country-name"
+                            : "off"
+                  }
+                  value={v[f.key as keyof Fields] as string}
+                  onChange={(e) =>
+                    set(f.key as keyof Fields, e.target.value as never)
+                  }
+                  aria-invalid={!!errors[f.key]}
+                  aria-describedby={
+                    errors[f.key] ? `${f.key}-error` : undefined
+                  }
+                />
+              )}
 
-            {errors[f.key] && (
-              <span
-                id={`${f.key}-error`}
-                role="alert"
-                className="mt-2 block text-sm text-destructive"
-              >
-                {errors[f.key]}
-              </span>
-            )}
-          </label>
-        ))}
+              {errors[f.key] && (
+                <span
+                  id={`${f.key}-error`}
+                  role="alert"
+                  className="mt-2 block text-sm text-destructive"
+                >
+                  {errors[f.key]}
+                </span>
+              )}
+            </label>
+          ))}
       </div>
 
       {/* Optional calendar selection */}
@@ -496,17 +498,19 @@ export function RequestForm({
           <p>{FORM_COPY.review}</p>
 
           <dl className="divide-y divide-forest/15">
-            {FORM_FIELDS.map((f) => (
-              <div
-                key={f.key}
-                className="grid gap-2 py-3 sm:grid-cols-2"
-              >
-                <dt className="font-medium">{f.label}</dt>
-                <dd className="whitespace-pre-wrap break-words">
-                  {v[f.key as keyof Fields] || "Not provided"}
-                </dd>
-              </div>
-            ))}
+            {FORM_FIELDS
+              .filter((f) => f.key !== "timing")
+              .map((f) => (
+                <div
+                  key={f.key}
+                  className="grid gap-2 py-3 sm:grid-cols-2"
+                >
+                  <dt className="font-medium">{f.label}</dt>
+                  <dd className="whitespace-pre-wrap break-words">
+                    {v[f.key as keyof Fields] || "Not provided"}
+                  </dd>
+                </div>
+              ))}
 
             <div className="py-3">
               <dt className="font-medium">Preferred calendar date</dt>
