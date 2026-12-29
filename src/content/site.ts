@@ -1,15 +1,13 @@
 import contactHeroAsset from "@/assets/personal-request-delivery.webp";
 import termsHeroAsset from "@/assets/termsHero.webp";
-import videoPosterAsset from "@/assets/videoPoster.webp";
 import familyVideo from "@/assets/family-visit.mp4";
-import visitFamiliesPhoto from "@/assets/hero-visit.webp";
 import flowersNotePhoto from "@/assets/flowers-note.webp";
 import teaPhoto from "@/assets/hands-tea.webp";
 import homeCareAsset from "@/assets/homeCare.webp";
-import homeSupportAsset from "@/assets/homeSupport.webp";
-import aboutHeroAsset from "@/assets/aboutHero.webp";
-import aboutStoryAsset from "@/assets/aboutStory.webp";
-import servicesHeroAsset from "@/assets/servicesHero.webp";
+import personalHomeAsset from "@/assets/personal.webp";
+import heroHomeAsset from "@/assets/hero-home.webp";
+import bereavementStillAsset from "@/assets/bereavement.webp";
+import specialOccasionAsset from "@/assets/special-occasion.webp";
 import blogHeroAsset from "@/assets/blogHero.webp";
 import privacyHeroAsset from "@/assets/privacyHero.webp";
 import hospitalAsset from "@/assets/hospital.webp";
@@ -19,26 +17,23 @@ import giftsAsset from "@/assets/gifts.webp";
 import errandsAsset from "@/assets/errands.webp";
 import propertyAsset from "@/assets/property.webp";
 import bereavementAsset from "@/assets/bereavement-family-support.webp";
-import occasionsAsset from "@/assets/occasions.webp";
 import personalAsset from "@/assets/personal-request-delivery.webp";
-import storyPostAsset from "@/assets/storyPost.webp";
 import privacyPostAsset from "@/assets/privacyPost.webp";
-import lossPostAsset from "@/assets/lossPost.webp";
 import homelandAsset from "@/assets/homeland.webp";
 
 export const photos = {
   contactHero: { src: contactHeroAsset, alt: "A visitor delivering groceries to a smiling older woman at home" },
   termsHero: { src: termsHeroAsset, alt: "A woman holding bags of food outdoors" },
-  videoPoster: { src: videoPosterAsset, alt: "A smiling multigenerational family posing together" },
-  familyVisit: { src: visitFamiliesPhoto, alt: "Three generations of African women together" },
+  videoPoster: { src: homelandAsset, alt: "Rolling green tea fields and trees in Kericho, Kenya" },
+  familyVisit: { src: familyAsset, alt: "A visitor sharing tea and laughter with an older man on his veranda" },
   flowersNote: { src: flowersNotePhoto, alt: "A bouquet of soft pink flowers" },
   tea: { src: teaPhoto, alt: "A teapot pouring tea into a cup" },
 
   homeCare: { src: homeCareAsset, alt: "A team member checking a grocery receipt beside a basket of vegetables" },
-  homeSupport: { src: homeSupportAsset, alt: "A family holding hands together indoors" },
-  aboutHero: { src: aboutHeroAsset, alt: "Adults and children celebrating outdoors in traditional attire" },
-  aboutStory: { src: aboutStoryAsset, alt: "A child hugging their mother at home" },
-  servicesHero: { src: servicesHeroAsset, alt: "A family enjoying time together in colourful traditional clothing" },
+  homeSupport: { src: privacyPostAsset, alt: "Family hands held together in a black and white photograph" },
+  aboutHero: { src: personalHomeAsset, alt: "A team member arranging flowers and fruit in a welcoming home" },
+  aboutStory: { src: teaPhoto, alt: "A teapot pouring warm tea into a cup" },
+  servicesHero: { src: familyAsset, alt: "A visitor sharing tea and laughter with an older man on his veranda" },
   blogHero: { src: blogHeroAsset, alt: "A smiling young man holding books in a library" },
   privacyHero: { src: privacyHeroAsset, alt: "A mother and son sharing a hug indoors" },
   hospital: { src: hospitalAsset, alt: "A visitor sitting at the bedside of an older woman in hospital" },
@@ -48,12 +43,12 @@ export const photos = {
   errands: { src: errandsAsset, alt: "A team member unpacking a basket of fresh groceries in a kitchen" },
   property: { src: propertyAsset, alt: "A team member photographing a house from the gate" },
   bereavement: { src: bereavementAsset, alt: "A visitor comforting an older woman beside a grave with white flowers" },
-  occasions: { src: occasionsAsset, alt: "A family gathered outdoors for a celebration" },
+  occasions: { src: specialOccasionAsset, alt: "A smiling woman celebrating at an intimate family event" },
   personal: { src: personalAsset, alt: "A visitor delivering a basket of groceries to an older woman at her door" },
-  storyPost: { src: storyPostAsset, alt: "A smiling family sharing a joyful moment in traditional attire" },
+  storyPost: { src: heroHomeAsset, alt: "A woman walking toward a family home in the Kenyan countryside" },
   privacyPost: { src: privacyPostAsset, alt: "Family hands held together in a black and white photograph" },
   homeland: { src: homelandAsset, alt: "Rolling green tea fields and trees in Kericho, Kenya" },
-  lossPost: { src: lossPostAsset, alt: "A family standing together outdoors in colourful attire" },
+  lossPost: { src: bereavementStillAsset, alt: "A visitor placing white lilies at a graveside with dignity" },
 };
 
 export const images = { familyVideo };

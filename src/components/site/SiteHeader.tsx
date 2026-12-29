@@ -32,7 +32,7 @@ export function SiteHeader() {
             <Link
               key={page.label}
               to={page.to}
-              hash={"hash" in page ? page.hash : undefined}
+              {...("hash" in page ? { hash: page.hash } : {})}
               activeOptions={{ exact: true }}
               activeProps={{ className: home ? "text-gold" : "text-gold-deep" }}
               className={home ? "py-3 text-sm font-medium tracking-[0.04em] transition-colors hover:text-gold" : "py-3 text-sm font-medium tracking-[0.04em] transition-colors hover:text-gold-deep"}
@@ -70,7 +70,7 @@ export function SiteHeader() {
               <li key={page.label} className="border-b border-forest/10 last:border-b-0">
                 <Link
                   to={page.to}
-                  hash={"hash" in page ? page.hash : undefined}
+                  {...("hash" in page ? { hash: page.hash } : {})}
                   onClick={close}
                   activeOptions={{ exact: true }}
                   activeProps={{ className: "text-gold-deep" }}
