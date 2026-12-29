@@ -1,6 +1,7 @@
+
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { LegalPage } from "@/components/site/LegalPage";
-import { EMAIL, photos } from "@/content/site";
+import { EMAIL } from "@/content/site";
 import { PRIVACY_POST } from "@/content/blog";
 
 const TITLE = "Privacy policy — Roots & Runs Diaspora Concierge";
@@ -27,8 +28,8 @@ function Privacy() {
       eyebrow="Privacy"
       title="Privacy policy"
       updated="15 December 2026"
-      image={photos.privacyHero.src}
-      imageAlt={photos.privacyHero.alt}
+      image="/images/privacy-visit.jpg"
+      imageAlt="An African woman making a caring visit to an elderly family member at home"
     >
       <section>
         <p>
