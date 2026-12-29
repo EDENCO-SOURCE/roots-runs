@@ -46,3 +46,8 @@ Supplied by the owner as stock images: `hospital.webp`, `family.webp`, `gifts.we
 - `bereavement-family-support.webp`: supplied in `Screenshot_20261221-101452.jpg`, cropped to remove chat interface and caption.
 - `personal-request-delivery.webp`: supplied in `Screenshot_20261221-101505.jpg`, cropped to remove chat interface and caption; used for Personalised Requests and Contact.
 - Original photographer and reuse licence for these owner-supplied images have not been independently verified.
+
+## Child-safety media update (29 December 2026)
+
+- `family-visit.mp4`: replaced with Pexels video `https://www.pexels.com/video/group-of-african-women-reading-book-under-tree-9653701/` by Ikechi Ugwoeje (royalty-free Pexels licence; African adult women outdoors, no children).
+- Removed all photographs showing children's faces (`aboutHero.webp`, `aboutStory.webp`, `servicesHero.webp`, `hero-visit.webp`, `homeSupport.webp`, `occasions.webp`, `storyPost.webp`, `lossPost.webp`, `videoPoster.webp`, `contactHero.webp`, `family-video-poster.webp`, `boarding-school.webp`) and replaced site slots with existing verified adult/scene photographs (`personal.webp`, `hands-tea.webp`, `family.webp`, `special-occasion.webp`, `hero-home.webp`, `bereavement.webp`, `privacyPost.webp`, `homeland.webp`).

@@ -30,6 +30,7 @@ function Contact() {
   return (
     <>
       <PageHero
+        eyebrow="Start a request"
         title="Let us be your hands back home."
         lede="Tell us who you would like us to look in on, or what you would like us to take care of. We would love to help."
         image={photos.contactHero.src}

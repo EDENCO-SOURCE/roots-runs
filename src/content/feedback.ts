@@ -383,6 +383,7 @@ export const FORM_COPY = {
     "Your request was not saved. Your details are still here; please try again, or contact us directly.",
   review:
     "Please check your details before sending. You can go back to make changes.",
+  saveDetails: "Save my details as a draft on this device",
 };
 
 export const STAFF_COPY = {
@@ -401,7 +402,7 @@ export const PRIVACY_SETUP = {
 export const FORM_FIELDS = [
   { key: "fullName", label: "Your name", step: 0 },
   { key: "country", label: "Country you live in", step: 0 },
-  { key: "email", label: "Email", step: 0 },
+  { key: "email", label: "Email (put your best active email)", step: 0 },
   { key: "whatsapp", label: "WhatsApp number (with country code)", step: 0 },
   { key: "whoToVisit", label: "Who should we visit, or what needs doing?", step: 1 },
   { key: "location", label: "Location in Kenya", step: 1 },

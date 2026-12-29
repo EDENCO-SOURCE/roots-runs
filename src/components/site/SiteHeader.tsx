@@ -7,6 +7,7 @@ import { Wordmark } from "./Wordmark";
 const PAGES = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
+  { to: "/", hash: "our-team", label: "Our Team" },
   { to: "/services", label: SERVICES_LABEL },
   { to: "/how-it-works", label: "How It Works" },
   { to: "/faqs", label: "FAQs" },
@@ -29,8 +30,9 @@ export function SiteHeader() {
         <nav aria-label="Main" className="hidden items-center gap-7 lg:flex">
           {PAGES.map((page) => (
             <Link
-              key={page.to}
+              key={page.label}
               to={page.to}
+              hash={"hash" in page ? page.hash : undefined}
               activeOptions={{ exact: true }}
               activeProps={{ className: home ? "text-gold" : "text-gold-deep" }}
               className={home ? "py-3 text-sm font-medium tracking-[0.04em] transition-colors hover:text-gold" : "py-3 text-sm font-medium tracking-[0.04em] transition-colors hover:text-gold-deep"}
@@ -65,9 +67,10 @@ export function SiteHeader() {
         >
           <ul>
             {PAGES.map((page) => (
-              <li key={page.to} className="border-b border-forest/10 last:border-b-0">
+              <li key={page.label} className="border-b border-forest/10 last:border-b-0">
                 <Link
                   to={page.to}
+                  hash={"hash" in page ? page.hash : undefined}
                   onClick={close}
                   activeOptions={{ exact: true }}
                   activeProps={{ className: "text-gold-deep" }}

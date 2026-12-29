@@ -8,11 +8,13 @@ export function ServiceIndex() {
       {SERVICES.map((service) => (
         <article key={service.slug} className="group border-b border-forest/20 pb-7">
           <Link to="/services/$slug" params={{ slug: service.slug }} className="block">
-            <img src={service.image} alt={service.imageAlt} width={1536} height={1024} loading="lazy" decoding="async" className="aspect-[3/2] w-full object-cover" />
-            <h3 className="mt-6 font-display text-3xl font-medium leading-tight text-forest">
+            <div className="flex aspect-[3/2] w-full items-center justify-center overflow-hidden bg-sand">
+              <img src={service.image} alt={service.imageAlt} width={1536} height={1024} loading="lazy" decoding="async" className="size-full object-contain" />
+            </div>
+            <h3 className="mt-6 font-display text-3xl font-bold leading-tight text-forest">
               {service.title}
             </h3>
-            {service.tagline ? <p className="mt-3 font-medium italic text-forest">{service.tagline}</p> : null}
+            {service.tagline ? <p className="mt-3 text-sm font-normal italic text-forest/80">{service.tagline}</p> : null}
             <p className="mt-3 leading-relaxed text-muted-foreground">{service.summary}</p>
             <span className="mt-5 inline-flex items-center gap-2 text-xs font-medium uppercase tracking-[0.2em] text-forest">
               Explore service <ArrowUpRight className="size-3.5" />

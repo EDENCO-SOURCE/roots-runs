@@ -21,7 +21,7 @@ export const Route = createFileRoute("/how-it-works")({
 
 function HowItWorksPage() {
   const [activeStep, setActiveStep] = useState(0);
-  const currentStep = STEPS[activeStep];
+  const currentStep = STEPS[activeStep] ?? STEPS[0]!;
 
   return (
     <>

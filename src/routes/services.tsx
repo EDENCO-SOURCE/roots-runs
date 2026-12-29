@@ -77,7 +77,7 @@ function Services() {
               <Link
                 to="/services/$slug"
                 params={{ slug: service.slug }}
-                className="mb-6 block"
+                className="mb-6 flex aspect-[3/2] w-full items-center justify-center overflow-hidden bg-sand"
                 aria-label={`Explore ${service.title}`}
               >
                 <img
@@ -87,16 +87,16 @@ function Services() {
                   height={1024}
                   loading="lazy"
                   decoding="async"
-                  className="aspect-[3/2] w-full object-cover"
+                  className="size-full object-contain"
                 />
               </Link>
 
-              <h2 className="font-display text-3xl text-forest">
+              <h2 className="font-display text-3xl font-bold text-forest">
                 {service.title}
               </h2>
 
               {service.tagline ? (
-                <p className="mt-3 font-medium italic text-forest">
+                <p className="mt-3 text-sm font-normal italic text-forest/80">
                   {service.tagline}
                 </p>
               ) : null}

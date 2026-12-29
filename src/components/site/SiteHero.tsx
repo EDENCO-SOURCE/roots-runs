@@ -40,7 +40,7 @@ export function SiteHero() {
             loop
             playsInline
             preload="metadata"
-            aria-label="Family members spending time together"
+            aria-label="African women spending peaceful time together outdoors"
             onPlay={() => setPlaying(true)}
             onPause={() => setPlaying(false)}
           >
@@ -50,11 +50,11 @@ export function SiteHero() {
       <div aria-hidden="true" className="absolute inset-0 -z-10 bg-forest-deep/40" />
       <div className="w-full px-5 py-16 md:px-12 md:py-24">
         <div className="hero-rise hero-video-copy max-w-2xl">
-          <p className="eyebrow text-gold">{HOME_HERO.eyebrow}</p>
-          <h1 className="mt-6 font-display text-5xl font-medium leading-[1.02] tracking-[-0.035em] md:text-7xl">
+          <p className="text-sm font-bold uppercase tracking-[0.22em] text-gold md:text-base">{HOME_HERO.eyebrow}</p>
+          <h1 className="mt-6 font-display text-5xl font-bold leading-[1.02] tracking-[-0.035em] md:text-7xl">
             {HOME_HERO.title}
           </h1>
-          <p className="mt-5 text-xl font-medium">{HOME_HERO.tagline}</p>
+          <p className="mt-5 text-xl font-normal text-cream/90">{HOME_HERO.tagline}</p>
           <p className="mt-7 text-lg leading-relaxed text-cream">{HOME_HERO.lede}</p>
           <div className="mt-9 flex flex-wrap gap-3">
             <Link to="/contact" className="btn btn-gold">{HOME_HERO.primaryLabel} <ArrowRight /></Link>
