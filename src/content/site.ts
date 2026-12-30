@@ -90,6 +90,7 @@ export type Service = {
   heading?: string;
   intro?: string[];
   lists?: { title: string; items: string[] }[];
+  howItWorks?: { title: string; description: string }[];
   faqs?: { question: string; answer: string }[];
   note?: string;
 };
@@ -104,6 +105,33 @@ export const SERVICES: Service[] = [
       "Having a loved one in hospital or recovering at home while you are thousands of miles away can be difficult.",
     image: photos.hospital.src,
     imageAlt: photos.hospital.alt,
+    howItWorks: [
+      {
+        title: "Tell us what you need.",
+        description:
+          "Share the service you need, the location, your preferred date and any important details.",
+      },
+      {
+        title: "Receive your personalised quotation.",
+        description:
+          "We review your request and provide a quotation outlining the proposed arrangements and costs.",
+      },
+      {
+        title: "Approve the arrangements.",
+        description:
+          "Once you approve the quotation, we confirm the schedule, responsibilities and any necessary arrangements.",
+      },
+      {
+        title: "We deliver the service.",
+        description:
+          "Our team coordinates the agreed assignment with care, professionalism and respect for your family’s privacy.",
+      },
+      {
+        title: "Receive your update.",
+        description:
+          "We share feedback after the service, including photographs or a written summary where appropriate and with consent.",
+      },
+    ],
     intro: [
       "Having a loved one in hospital or recovering at home while you are thousands of miles away can be difficult. You want to be there, offer encouragement, bring the little things they need and make sure they do not feel forgotten. Roots & Runs provides hospital and home visitation services for Kenyans living abroad who want someone to show up for their loved ones. We can visit patients, deliver requested essentials, spend time with them and share updates on how the visit went. Whether your loved one is undergoing treatment, recovering from surgery or simply needs some company, we help you maintain that personal connection.",
     ],
@@ -159,6 +187,33 @@ export const SERVICES: Service[] = [
       "Being miles away from home shouldn't mean being out of touch with the people who matter most.",
     image: photos.family.src,
     imageAlt: photos.family.alt,
+    howItWorks: [
+      {
+        title: "Tell us what you need.",
+        description:
+          "Share the service you need, the location, your preferred date and any important details.",
+      },
+      {
+        title: "Receive your personalised quotation.",
+        description:
+          "We review your request and provide a quotation outlining the proposed arrangements and costs.",
+      },
+      {
+        title: "Approve the arrangements.",
+        description:
+          "Once you approve the quotation, we confirm the schedule, responsibilities and any necessary arrangements.",
+      },
+      {
+        title: "We deliver the service.",
+        description:
+          "Our team coordinates the agreed assignment with care, professionalism and respect for your family’s privacy.",
+      },
+      {
+        title: "Receive your update.",
+        description:
+          "We share feedback after the service, including photographs or a written summary where appropriate and with consent.",
+      },
+    ],
     heading: "Someone to Check on the People You Love.",
     intro: [
       "Being miles away from home shouldn't mean being out of touch with the people who matter most. At Roots & Runs, we provide thoughtful family check-in visits for parents, grandparents, relatives and loved ones across Kenya. Whether you need someone to visit your elderly mother, spend time with your father, or simply check how a family member is doing, we are here to help. Our team makes personal visits, offers companionship, delivers requested essentials and takes time to listen. We provide you with an honest update after each visit, helping you stay connected and reassured even when you cannot be physically present.",
@@ -215,6 +270,33 @@ export const SERVICES: Service[] = [
       "A familiar, friendly face on visiting day. We visit your child on your behalf, bring favourite treats and essentials, and send you a loving update, so your child feels remembered and you feel close. Arranged with your consent and in line with school rules.",
     image: photos.school.src,
     imageAlt: photos.school.alt,
+    howItWorks: [
+      {
+        title: "Tell us what you need.",
+        description:
+          "Share the service you need, the location, your preferred date and any important details.",
+      },
+      {
+        title: "Receive your personalised quotation.",
+        description:
+          "We review your request and provide a quotation outlining the proposed arrangements and costs.",
+      },
+      {
+        title: "Approve the arrangements.",
+        description:
+          "Once you approve the quotation, we confirm the schedule, responsibilities and any necessary arrangements.",
+      },
+      {
+        title: "We deliver the service.",
+        description:
+          "Our team coordinates the agreed assignment with care, professionalism and respect for your family’s privacy.",
+      },
+      {
+        title: "Receive your update.",
+        description:
+          "We share feedback after the service, including photographs or a written summary where appropriate and with consent.",
+      },
+    ],
     heading: "When your child is at boarding school and you cannot make it.",
     intro: [
       "Boarding school can be a wonderful season of growth, and it can also mean a long stretch between hugs. When work, distance or circumstances keep you from visiting, we step in as a warm, familiar face, so your child knows they are loved, remembered and never forgotten on visiting day.",
@@ -257,6 +339,33 @@ export const SERVICES: Service[] = [
       "Distance should never stop you from making someone feel special.",
     image: photos.gifts.src,
     imageAlt: photos.gifts.alt,
+    howItWorks: [
+      {
+        title: "Tell us what you need.",
+        description:
+          "Share the service you need, the location, your preferred date and any important details.",
+      },
+      {
+        title: "Receive your personalised quotation.",
+        description:
+          "We review your request and provide a quotation outlining the proposed arrangements and costs.",
+      },
+      {
+        title: "Approve the arrangements.",
+        description:
+          "Once you approve the quotation, we confirm the schedule, responsibilities and any necessary arrangements.",
+      },
+      {
+        title: "We deliver the service.",
+        description:
+          "Our team coordinates the agreed assignment with care, professionalism and respect for your family’s privacy.",
+      },
+      {
+        title: "Receive your update.",
+        description:
+          "We share feedback after the service, including photographs or a written summary where appropriate and with consent.",
+      },
+    ],
     heading: "Make Every Special Moment Feel Close, Even From Miles Away.",
     intro: [
       "Distance should never stop you from making someone feel special. Whether it is your mother's birthday, your parents' anniversary, a graduation, a wedding or simply a moment when you want someone back home to know you are thinking of them, Roots & Runs helps you celebrate from wherever you are in the world. We organise personalised gifts and deliveries, helping you turn your thoughtful intentions into meaningful experiences. From flowers and birthday cakes to carefully selected gift hampers, we help you make special occasions memorable. For fully hosted celebrations such as anniversaries, bridal showers and surprise parties, see Small Event Planning (Section 9).",
@@ -318,6 +427,33 @@ export const SERVICES: Service[] = [
       "Managing responsibilities back home while living abroad can be challenging.",
     image: photos.errands.src,
     imageAlt: photos.errands.alt,
+    howItWorks: [
+      {
+        title: "Tell us what you need.",
+        description:
+          "Share the service you need, the location, your preferred date and any important details.",
+      },
+      {
+        title: "Receive your personalised quotation.",
+        description:
+          "We review your request and provide a quotation outlining the proposed arrangements and costs.",
+      },
+      {
+        title: "Approve the arrangements.",
+        description:
+          "Once you approve the quotation, we confirm the schedule, responsibilities and any necessary arrangements.",
+      },
+      {
+        title: "We deliver the service.",
+        description:
+          "Our team coordinates the agreed assignment with care, professionalism and respect for your family’s privacy.",
+      },
+      {
+        title: "Receive your update.",
+        description:
+          "We share feedback after the service, including photographs or a written summary where appropriate and with consent.",
+      },
+    ],
     heading: "Everyday Things, Taken Care of Back Home.",
     intro: [
       "Managing responsibilities back home while living abroad can be challenging. From shopping for household essentials to delivering important documents or arranging home improvements, some things simply require someone on the ground. Roots & Runs provides practical errand-running and household support services to help you manage everyday responsibilities in Kenya. Whether you need someone to purchase groceries, collect approved items, deliver documents, coordinate a repair or supervise a technician working at your home, we help make the process easier. You tell us what needs to be done, and we coordinate the arrangements on your behalf.",
@@ -380,6 +516,33 @@ export const SERVICES: Service[] = [
       "You worked hard for it. We look in on your home, rental, land or project, regularly or just once, and send photos and video so you can see for yourself how things stand.",
     image: photos.property.src,
     imageAlt: photos.property.alt,
+    howItWorks: [
+      {
+        title: "Tell us what you need.",
+        description:
+          "Share the service you need, the location, your preferred date and any important details.",
+      },
+      {
+        title: "Receive your personalised quotation.",
+        description:
+          "We review your request and provide a quotation outlining the proposed arrangements and costs.",
+      },
+      {
+        title: "Approve the arrangements.",
+        description:
+          "Once you approve the quotation, we confirm the schedule, responsibilities and any necessary arrangements.",
+      },
+      {
+        title: "We deliver the service.",
+        description:
+          "Our team coordinates the agreed assignment with care, professionalism and respect for your family’s privacy.",
+      },
+      {
+        title: "Receive your update.",
+        description:
+          "We share feedback after the service, including photographs or a written summary where appropriate and with consent.",
+      },
+    ],
     heading: "Peace of mind for what you have built back home.",
     intro: [
       "A house left empty, a rental you manage from afar, a plot of land or a building project still going up: all of it deserves a trusted pair of eyes. We visit on your behalf, on a schedule or whenever you ask, and send you a clear report.",
@@ -411,6 +574,33 @@ export const SERVICES: Service[] = [
       "When you could not travel for the funeral, we visit the family and the graveside for you, and afterwards tell you about it as someone who was there.",
     image: photos.bereavement.src,
     imageAlt: photos.bereavement.alt,
+    howItWorks: [
+      {
+        title: "Tell us what you need.",
+        description:
+          "Share the service you need, the location, your preferred date and any important details.",
+      },
+      {
+        title: "Receive your personalised quotation.",
+        description:
+          "We review your request and provide a quotation outlining the proposed arrangements and costs.",
+      },
+      {
+        title: "Approve the arrangements.",
+        description:
+          "Once you approve the quotation, we confirm the schedule, responsibilities and any necessary arrangements.",
+      },
+      {
+        title: "We deliver the service.",
+        description:
+          "Our team coordinates the agreed assignment with care, professionalism and respect for your family’s privacy.",
+      },
+      {
+        title: "Receive your update.",
+        description:
+          "We share feedback after the service, including photographs or a written summary where appropriate and with consent.",
+      },
+    ],
     heading: "When you could not be there to say goodbye.",
     intro: [
       "Distance, work, visas and flights do not always allow you to travel home for a funeral, and missing it can weigh heavily on the heart. We can be present on your behalf, with dignity and compassion, so your family knows you are with them.",
@@ -440,6 +630,33 @@ export const SERVICES: Service[] = [
       "We help you plan and host small, intimate events in Kenya while you are abroad, coordinating the venue, décor, food, cake, gifts, guests and the day itself.",
     image: photos.occasions.src,
     imageAlt: photos.occasions.alt,
+    howItWorks: [
+      {
+        title: "Tell us what you need.",
+        description:
+          "Share the service you need, the location, your preferred date and any important details.",
+      },
+      {
+        title: "Receive your personalised quotation.",
+        description:
+          "We review your request and provide a quotation outlining the proposed arrangements and costs.",
+      },
+      {
+        title: "Approve the arrangements.",
+        description:
+          "Once you approve the quotation, we confirm the schedule, responsibilities and any necessary arrangements.",
+      },
+      {
+        title: "We deliver the service.",
+        description:
+          "Our team coordinates the agreed assignment with care, professionalism and respect for your family’s privacy.",
+      },
+      {
+        title: "Receive your update.",
+        description:
+          "We share feedback after the service, including photographs or a written summary where appropriate and with consent.",
+      },
+    ],
     heading: "Celebrate Together, Even When You Are Far Away.",
     intro: [
       "Some moments deserve more than a delivery. Whether it is your parents' 30th anniversary, a sister's bridal shower or a surprise birthday for someone who will never see it coming, Roots & Runs helps you plan and host small, intimate events in Kenya while you are abroad. You share your vision, budget and guest list, and we coordinate the details: the venue, décor, food, cake, gifts and the day itself. You receive updates throughout and photos or video from the celebration, so you feel part of it. Our events are designed for small gatherings, typically at a home, garden or restaurant, and are tailored to your family and traditions.",
@@ -460,16 +677,6 @@ export const SERVICES: Service[] = [
           "Live video call or recorded greetings arranged during the event, where possible.",
           "Photographs and video highlights shared after the event.",
           "Set-up and clean-up on the day.",
-        ],
-      },
-      {
-        title: "How it works",
-        items: [
-          "Share your idea: the occasion, date, location, approximate guest numbers, budget and any theme or preferences.",
-          "Receive a plan and quotation covering the venue, décor, food, vendors and our coordination fee.",
-          "Approve the plan and confirm the deposit and final details.",
-          "We coordinate vendors, guests and logistics, and keep you updated with photos and progress.",
-          "On the day, we manage set-up and run-through, and share photos, video and a short summary afterwards.",
         ],
       },
     ],
@@ -512,6 +719,33 @@ export const SERVICES: Service[] = [
       "Not every need fits neatly into a service category.",
     image: photos.personal.src,
     imageAlt: photos.personal.alt,
+    howItWorks: [
+      {
+        title: "Tell us what you need.",
+        description:
+          "Share the service you need, the location, your preferred date and any important details.",
+      },
+      {
+        title: "Receive your personalised quotation.",
+        description:
+          "We review your request and provide a quotation outlining the proposed arrangements and costs.",
+      },
+      {
+        title: "Approve the arrangements.",
+        description:
+          "Once you approve the quotation, we confirm the schedule, responsibilities and any necessary arrangements.",
+      },
+      {
+        title: "We deliver the service.",
+        description:
+          "Our team coordinates the agreed assignment with care, professionalism and respect for your family’s privacy.",
+      },
+      {
+        title: "Receive your update.",
+        description:
+          "We share feedback after the service, including photographs or a written summary where appropriate and with consent.",
+      },
+    ],
     heading: "If It Matters to You, Let's Find a Way to Help.",
     intro: [
       "Not every need fits neatly into a service category. Sometimes you need something specific done back home, and you simply need a reliable person to coordinate it. Roots & Runs welcomes personalised requests from Kenyans living abroad. Whether it involves coordinating a special family arrangement, organising a surprise, making a local follow-up or handling an unusual task, we are happy to explore how we can help. Tell us what you have in mind, where the service is needed and when you would like it done. We will review your request, establish what is required and provide a personalised plan and quotation.",
