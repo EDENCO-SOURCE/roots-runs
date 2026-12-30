@@ -143,6 +143,54 @@ function ServicePage() {
           </div>
         ))}
 
+        {service.howItWorks && service.howItWorks.length > 0 ? (
+          <section
+            aria-labelledby="how-it-works-heading"
+            className="space-y-8"
+          >
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-widest text-forest">
+                Simple and personal
+              </p>
+
+              <h2
+                id="how-it-works-heading"
+                className="mt-3 text-3xl font-semibold text-forest md:text-4xl"
+              >
+                How It Works
+              </h2>
+
+              <p className="mt-3 text-base leading-relaxed text-muted-foreground">
+                From your first enquiry to the final update, we make arranging
+                support back home straightforward.
+              </p>
+            </div>
+
+            <div className="space-y-6">
+              {service.howItWorks.map((step, index) => (
+                <div
+                  key={step.title}
+                  className="flex gap-5 border-b border-forest/15 pb-6"
+                >
+                  <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-forest text-white font-semibold">
+                    {index + 1}
+                  </div>
+
+                  <div>
+                    <h3 className="text-xl font-semibold text-forest">
+                      {step.title}
+                    </h3>
+
+                    <p className="mt-2 leading-relaxed text-muted-foreground">
+                      {step.description}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        ) : null}
+
         {service.faqs && service.faqs.length > 0 ? (
           <section aria-labelledby="service-faq-heading" className="space-y-6">
             <div>
