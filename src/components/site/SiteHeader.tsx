@@ -32,7 +32,7 @@ export function SiteHeader() {
           : "fixed inset-x-0 top-0 z-50 border-b border-forest/15 border-t border-gold/35 bg-background text-forest"
       }
     >
-      <div className="mx-auto flex h-20 max-w-[100rem] items-center justify-between gap-6 px-5 md:h-24 md:px-12">
+      <div className="mx-auto flex h-20 max-w-[100rem] items-center justify-between gap-2 px-4 sm:gap-6 sm:px-5 md:h-24 md:px-12">
         <Link
           to="/"
           onClick={close}
@@ -45,7 +45,7 @@ export function SiteHeader() {
         {/* Desktop navigation */}
         <nav
           aria-label="Main"
-          className="hidden items-center gap-7 lg:flex"
+          className="hidden items-center gap-7 xl:flex"
         >
           {PAGES.map((page) => (
             <Link
@@ -71,8 +71,8 @@ export function SiteHeader() {
           to="/contact"
           className={
             home
-              ? "btn btn-line-light hidden !px-5 !py-3 lg:inline-flex"
-              : "btn btn-forest hidden !px-5 !py-3 lg:inline-flex"
+              ? "btn btn-line-light hidden !px-5 !py-3 xl:inline-flex"
+              : "btn btn-forest hidden !px-5 !py-3 xl:inline-flex"
           }
         >
           Start a request
@@ -85,7 +85,7 @@ export function SiteHeader() {
           aria-controls="site-menu"
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((value) => !value)}
-          className={`inline-flex items-center gap-2 border px-4 py-2.5 text-sm font-medium lg:hidden ${
+          className={`inline-flex min-h-11 shrink-0 items-center gap-2 border px-3 py-2.5 text-sm font-medium xl:hidden ${
             home ? "border-cream/60" : "border-forest/30"
           }`}
         >
@@ -103,7 +103,7 @@ export function SiteHeader() {
         <nav
           id="site-menu"
           aria-label="Mobile"
-          className="border-t border-forest/15 bg-background px-5 py-4 text-forest lg:hidden"
+          className="max-h-[calc(100dvh-5rem)] overflow-y-auto overscroll-contain border-t border-forest/15 bg-background px-5 py-4 text-forest md:max-h-[calc(100dvh-6rem)] xl:hidden"
         >
           <ul>
             {PAGES.map((page) => (

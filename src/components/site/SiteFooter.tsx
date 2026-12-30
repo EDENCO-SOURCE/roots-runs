@@ -17,8 +17,8 @@ export function SiteFooter() {
           className="footer-photo absolute inset-0 z-0 h-full w-full object-cover"
         />
         <div className="absolute inset-0 z-10 bg-forest-deep/70" aria-hidden="true" />
-      <div className="relative z-20 h-[22rem] md:h-[30rem]">
-        <div className="relative z-20 mx-auto flex h-full max-w-[90rem] items-end px-5 pb-12 md:px-12 md:pb-16">
+      <div className="relative z-20 min-h-[22rem] md:min-h-[30rem]">
+        <div className="relative z-20 mx-auto flex min-h-[22rem] max-w-[90rem] items-end px-5 py-12 md:min-h-[30rem] md:px-12 md:py-16">
           <Reveal className="max-w-2xl">
             <p className="eyebrow text-gold">{FOOTER.eyebrow}</p>
             <p className="mt-4 font-display text-4xl leading-tight text-cream md:text-6xl">
@@ -31,7 +31,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="relative z-20 mx-auto max-w-[90rem] px-5 py-16 md:px-12 md:py-20">
-        <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.2fr)]">
           <div>
             <Wordmark />
             <p className="mt-6 font-display text-2xl italic text-gold">
@@ -70,7 +70,7 @@ export function SiteFooter() {
             <p className="eyebrow text-gold">Write to us</p>
             <a
               href={`mailto:${EMAIL}`}
-              className="mt-5 block font-display text-2xl underline-offset-4 hover:underline"
+              className="mt-5 block break-words font-display text-xl underline-offset-4 hover:underline"
             >
               {EMAIL}
             </a>

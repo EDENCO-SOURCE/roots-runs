@@ -5,7 +5,7 @@ import { HOME_HERO, whatsappLink } from "@/content/site";
 
 export function SiteHero() {
   return (
-    <section className="relative isolate flex min-h-[52rem] items-center overflow-hidden bg-sand pt-20 text-cream md:min-h-[56rem] md:pt-24 lg:min-h-[48rem] lg:max-h-[60rem] lg:h-[calc(100svh-6rem)]">
+    <section className="relative isolate flex min-h-[calc(100svh-2rem)] items-center overflow-hidden bg-sand pt-20 text-cream md:min-h-[56rem] md:pt-24 lg:min-h-[48rem] lg:max-h-[60rem] lg:h-[calc(100svh-6rem)]">
       {/* Animated homepage hero background */}
       <div className="absolute inset-0 -z-10">
         <img
@@ -43,7 +43,7 @@ export function SiteHero() {
             {HOME_HERO.lede}
           </p>
 
-          <div className="mt-9 flex flex-wrap gap-3">
+          <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <Link to="/contact" className="btn btn-gold">
               {HOME_HERO.primaryLabel} <ArrowRight />
             </Link>
