@@ -58,6 +58,7 @@ function formatDate(value: string) {
   if (!value) return "Not selected";
 
   const [year, month, day] = value.split("-").map(Number);
+  if (year === undefined || month === undefined || day === undefined) return value;
 
   return new Date(year, month - 1, day).toLocaleDateString("en-KE", {
     weekday: "long",
@@ -402,15 +403,15 @@ export function RequestForm({
                     set("preferredDate", e.target.value)
                   }
                   required={calendarEnabled}
-                  aria-invalid={!!errors.preferredDate}
+                  aria-invalid={!!errors["preferredDate"]}
                 />
 
-                {errors.preferredDate && (
+                {errors["preferredDate"] && (
                   <span
                     role="alert"
                     className="mt-2 block text-sm text-destructive"
                   >
-                    {errors.preferredDate}
+                    {errors["preferredDate"]}
                   </span>
                 )}
               </label>
@@ -428,15 +429,15 @@ export function RequestForm({
                     set("preferredTime", e.target.value)
                   }
                   required={calendarEnabled}
-                  aria-invalid={!!errors.preferredTime}
+                  aria-invalid={!!errors["preferredTime"]}
                 />
 
-                {errors.preferredTime && (
+                {errors["preferredTime"] && (
                   <span
                     role="alert"
                     className="mt-2 block text-sm text-destructive"
                   >
-                    {errors.preferredTime}
+                    {errors["preferredTime"]}
                   </span>
                 )}
               </label>
@@ -544,9 +545,9 @@ export function RequestForm({
             </span>
           </label>
 
-          {errors.consent && (
+          {errors["consent"] && (
             <p role="alert" className="text-destructive">
-              {errors.consent}
+              {errors["consent"]}
             </p>
           )}
 

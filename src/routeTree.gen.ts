@@ -16,6 +16,7 @@ import { Route as AuthRouteImport } from './routes/auth'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as FaqsRouteImport } from './routes/faqs'
 import { Route as HowItWorksRouteImport } from './routes/how-it-works'
+import { Route as OurTeamRouteImport } from './routes/our-team'
 import { Route as PackagesAndQuotationsRouteImport } from './routes/packages-and-quotations'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as ServicesRouteImport } from './routes/services'
@@ -58,6 +59,11 @@ const FaqsRoute = FaqsRouteImport.update({
 const HowItWorksRoute = HowItWorksRouteImport.update({
   id: '/how-it-works',
   path: '/how-it-works',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OurTeamRoute = OurTeamRouteImport.update({
+  id: '/our-team',
+  path: '/our-team',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PackagesAndQuotationsRoute = PackagesAndQuotationsRouteImport.update({
@@ -113,6 +119,7 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/faqs': typeof FaqsRoute
   '/how-it-works': typeof HowItWorksRoute
+  '/our-team': typeof OurTeamRoute
   '/packages-and-quotations': typeof PackagesAndQuotationsRoute
   '/privacy': typeof PrivacyRoute
   '/services': typeof ServicesRoute
@@ -130,6 +137,7 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/faqs': typeof FaqsRoute
   '/how-it-works': typeof HowItWorksRoute
+  '/our-team': typeof OurTeamRoute
   '/packages-and-quotations': typeof PackagesAndQuotationsRoute
   '/privacy': typeof PrivacyRoute
   '/services': typeof ServicesRoute
@@ -149,6 +157,7 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/faqs': typeof FaqsRoute
   '/how-it-works': typeof HowItWorksRoute
+  '/our-team': typeof OurTeamRoute
   '/packages-and-quotations': typeof PackagesAndQuotationsRoute
   '/privacy': typeof PrivacyRoute
   '/services': typeof ServicesRoute
@@ -168,6 +177,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/faqs'
     | '/how-it-works'
+    | '/our-team'
     | '/packages-and-quotations'
     | '/privacy'
     | '/services'
@@ -185,6 +195,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/faqs'
     | '/how-it-works'
+    | '/our-team'
     | '/packages-and-quotations'
     | '/privacy'
     | '/services'
@@ -203,6 +214,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/faqs'
     | '/how-it-works'
+    | '/our-team'
     | '/packages-and-quotations'
     | '/privacy'
     | '/services'
@@ -222,6 +234,7 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   FaqsRoute: typeof FaqsRoute
   HowItWorksRoute: typeof HowItWorksRoute
+  OurTeamRoute: typeof OurTeamRoute
   PackagesAndQuotationsRoute: typeof PackagesAndQuotationsRoute
   PrivacyRoute: typeof PrivacyRoute
   ServicesRoute: typeof ServicesRoute
@@ -281,6 +294,13 @@ declare module '@tanstack/react-router' {
       path: '/how-it-works'
       fullPath: '/how-it-works'
       preLoaderRoute: typeof HowItWorksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/our-team': {
+      id: '/our-team'
+      path: '/our-team'
+      fullPath: '/our-team'
+      preLoaderRoute: typeof OurTeamRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/packages-and-quotations': {
@@ -368,6 +388,7 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   FaqsRoute: FaqsRoute,
   HowItWorksRoute: HowItWorksRoute,
+  OurTeamRoute: OurTeamRoute,
   PackagesAndQuotationsRoute: PackagesAndQuotationsRoute,
   PrivacyRoute: PrivacyRoute,
   ServicesRoute: ServicesRoute,
