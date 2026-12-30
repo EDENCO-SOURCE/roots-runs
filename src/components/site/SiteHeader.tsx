@@ -1,3 +1,4 @@
+
 import { Link, useLocation } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
@@ -7,7 +8,7 @@ import { Wordmark } from "./Wordmark";
 const PAGES = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
-  { to: "/", hash: "our-team", label: "Our Team" },
+  { to: "/our-team", label: "Our Team" },
   { to: "/services", label: SERVICES_LABEL },
   { to: "/how-it-works", label: "How It Works" },
   { to: "/faqs", label: "FAQs" },
@@ -16,61 +17,102 @@ const PAGES = [
 ] as const;
 
 export function SiteHeader() {
-  const home = useLocation({ select: (location) => location.pathname === "/" });
+  const home = useLocation({
+    select: (location) => location.pathname === "/",
+  });
+
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
 
   return (
-    <header className={home ? "absolute inset-x-0 top-0 z-50 border-b border-cream/25 border-t border-cream/30 text-cream" : "fixed inset-x-0 top-0 z-50 border-b border-forest/15 border-t border-gold/35 bg-background text-forest"}>
+    <header
+      className={
+        home
+          ? "absolute inset-x-0 top-0 z-50 border-b border-cream/25 border-t border-cream/30 text-cream"
+          : "fixed inset-x-0 top-0 z-50 border-b border-forest/15 border-t border-gold/35 bg-background text-forest"
+      }
+    >
       <div className="mx-auto flex h-20 max-w-[100rem] items-center justify-between gap-6 px-5 md:h-24 md:px-12">
-        <Link to="/" onClick={close} aria-label="Roots & Runs, home" className="shrink-0">
+        <Link
+          to="/"
+          onClick={close}
+          aria-label="Roots & Runs, home"
+          className="shrink-0"
+        >
           <Wordmark />
         </Link>
 
-        <nav aria-label="Main" className="hidden items-center gap-7 lg:flex">
+        {/* Desktop navigation */}
+        <nav
+          aria-label="Main"
+          className="hidden items-center gap-7 lg:flex"
+        >
           {PAGES.map((page) => (
             <Link
               key={page.label}
               to={page.to}
-              {...("hash" in page ? { hash: page.hash } : {})}
               activeOptions={{ exact: true }}
-              activeProps={{ className: home ? "text-gold" : "text-gold-deep" }}
-              className={home ? "py-3 text-sm font-medium tracking-[0.04em] transition-colors hover:text-gold" : "py-3 text-sm font-medium tracking-[0.04em] transition-colors hover:text-gold-deep"}
+              activeProps={{
+                className: home ? "text-gold" : "text-gold-deep",
+              }}
+              className={
+                home
+                  ? "py-3 text-sm font-medium tracking-[0.04em] transition-colors hover:text-gold"
+                  : "py-3 text-sm font-medium tracking-[0.04em] transition-colors hover:text-gold-deep"
+              }
             >
               {page.label}
             </Link>
           ))}
         </nav>
 
-        <Link to="/contact" className={home ? "btn btn-line-light hidden !px-5 !py-3 lg:inline-flex" : "btn btn-forest hidden !px-5 !py-3 lg:inline-flex"}>
+        {/* Desktop CTA */}
+        <Link
+          to="/contact"
+          className={
+            home
+              ? "btn btn-line-light hidden !px-5 !py-3 lg:inline-flex"
+              : "btn btn-forest hidden !px-5 !py-3 lg:inline-flex"
+          }
+        >
           Start a request
         </Link>
 
+        {/* Mobile menu button */}
         <button
           type="button"
           aria-expanded={open}
           aria-controls="site-menu"
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((value) => !value)}
-          className={`inline-flex items-center gap-2 border px-4 py-2.5 text-sm font-medium lg:hidden ${home ? "border-cream/60" : "border-forest/30"}`}
+          className={`inline-flex items-center gap-2 border px-4 py-2.5 text-sm font-medium lg:hidden ${
+            home ? "border-cream/60" : "border-forest/30"
+          }`}
         >
-          {open ? <X className="size-4" /> : <Menu className="size-4" />}
+          {open ? (
+            <X className="size-4" />
+          ) : (
+            <Menu className="size-4" />
+          )}
           {open ? "Close" : "Menu"}
         </button>
       </div>
 
+      {/* Mobile navigation */}
       {open ? (
         <nav
           id="site-menu"
           aria-label="Mobile"
-          className="border-t border-forest/15 bg-background text-forest px-5 py-4 lg:hidden"
+          className="border-t border-forest/15 bg-background px-5 py-4 text-forest lg:hidden"
         >
           <ul>
             {PAGES.map((page) => (
-              <li key={page.label} className="border-b border-forest/10 last:border-b-0">
+              <li
+                key={page.label}
+                className="border-b border-forest/10 last:border-b-0"
+              >
                 <Link
                   to={page.to}
-                  {...("hash" in page ? { hash: page.hash } : {})}
                   onClick={close}
                   activeOptions={{ exact: true }}
                   activeProps={{ className: "text-gold-deep" }}
@@ -81,7 +123,12 @@ export function SiteHeader() {
               </li>
             ))}
           </ul>
-          <Link to="/contact" onClick={close} className="btn btn-forest mt-4 w-full">
+
+          <Link
+            to="/contact"
+            onClick={close}
+            className="btn btn-forest mt-4 w-full"
+          >
             Start a request
           </Link>
         </nav>
